@@ -1,0 +1,8 @@
+DATA QUALITY REPORT
+Rows received: 1000
+Duplicate transaction IDs removed: 0
+Rows with invalid dates removed: 0
+Negative amount rows removed: 0
+Rows retained: 1000
+Uncategorised rows after standardisation: 55
+Refunds are treated as negative values in net spending.

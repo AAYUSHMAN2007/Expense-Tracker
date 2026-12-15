@@ -1,0 +1,26 @@
+transaction_id,transaction_date,category,subcategory,merchant,amount,transaction_type,payment_method,description
+TXN00001,2025-11-24,Food,Cafe,QuickMart,649.99,EXPENSE,Net Banking,Sample transaction 1
+TXN00002,2025-02-14,Shopping,Clothing,Local Store,1905.38,EXPENSE,Net Banking,Sample transaction 2
+TXN00003,2025-04-12,Bills,Water,Local Store,2774.92,EXPENSE,Debit Card,Sample transaction 3
+TXN00004,2025-12-24,Travel,Metro,Utility Provider,430.92,EXPENSE,UPI,Sample transaction 4
+TXN00005,2025-02-17,Travel,Metro,Local Store,2126.36,EXPENSE,Cash,Sample transaction 5
+TXN00006,2025-10-02,Food,Food Delivery,Movie House,243.06,EXPENSE,Credit Card,Sample transaction 6
+TXN00007,2025-10-23,Food,Groceries,Online Shop,162.27,EXPENSE,UPI,Sample transaction 7
+TXN00008,2025-04-30,Health,Clinic,Utility Provider,731.04,EXPENSE,Debit Card,Sample transaction 8
+TXN00009,2025-07-09,Travel,Metro,QuickMart,1769.46,EXPENSE,Net Banking,Sample transaction 9
+TXN00010,2025-11-22,Food,Restaurant,Fuel Point,450.34,EXPENSE,Debit Card,Sample transaction 10
+TXN00011,2025-12-17,Travel,Fuel,Online Shop,237.91,REFUND,UPI,Sample transaction 11
+TXN00012,2025-04-19,Education,Stationery,HealthPlus,2197.1,EXPENSE,Cash,Sample transaction 12
+TXN00013,2025-11-26,Shopping,Household,Movie House,6010.91,EXPENSE,Cash,Sample transaction 13
+TXN00014,2025-10-26,Travel,Cab,HealthPlus,2493.45,EXPENSE,UPI,Sample transaction 14
+TXN00015,2025-01-25,Health,Pharmacy,Book Hub,1587.24,EXPENSE,Net Banking,Sample transaction 15
+TXN00016,2025-02-02,Travel,Train,Fuel Point,2490.5,EXPENSE,UPI,Sample transaction 16
+TXN00017,2025-12-15,Bills,Mobile,Metro Services,1728.74,EXPENSE,Cash,Sample transaction 17
+TXN00018,2025-01-02,Others,Repairs,Metro Services,695.3,EXPENSE,Net Banking,Sample transaction 18
+TXN00019,2025-02-24,Health,Clinic,City Cafe,2112.09,EXPENSE,Debit Card,Sample transaction 19
+TXN00020,2025-07-11,Entertainment,Movies,QuickMart,1517.41,EXPENSE,Credit Card,Sample transaction 20
+TXN00021,2025-06-07,Food,Restaurant,QuickMart,2201.12,EXPENSE,Cash,Sample transaction 21
+TXN00022,2025-02-05,Others,Repairs,HealthPlus,1926.29,EXPENSE,Net Banking,Sample transaction 22
+TXN00023,2025-03-26,Food,Food Delivery,City Cafe,2412.69,EXPENSE,Credit Card,Sample transaction 23
+TXN00024,2025-07-24,Others,Repairs,HealthPlus,964.88,EXPENSE,UPI,Sample transaction 24
+TXN00025,2025-05-07,Food,Cafe,Movie House,101.53,EXPENSE,Debit Card,Sample transaction 25

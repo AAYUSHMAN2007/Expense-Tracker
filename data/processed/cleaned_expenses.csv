@@ -1,0 +1,1001 @@
+transaction_id,transaction_date,category,subcategory,merchant,amount,transaction_type,payment_method,description,signed_amount,month,year,month_number
+TXN00001,2025-11-24,Food,Cafe,QuickMart,649.99,EXPENSE,Net Banking,Sample transaction 1,649.99,2025-11,2025,11
+TXN00002,2025-02-14,Shopping,Clothing,Local Store,1905.38,EXPENSE,Net Banking,Sample transaction 2,1905.38,2025-02,2025,2
+TXN00003,2025-04-12,Bills,Water,Local Store,2774.92,EXPENSE,Debit Card,Sample transaction 3,2774.92,2025-04,2025,4
+TXN00004,2025-12-24,Travel,Metro,Utility Provider,430.92,EXPENSE,UPI,Sample transaction 4,430.92,2025-12,2025,12
+TXN00005,2025-02-17,Travel,Metro,Local Store,2126.36,EXPENSE,Cash,Sample transaction 5,2126.36,2025-02,2025,2
+TXN00006,2025-10-02,Food,Food Delivery,Movie House,243.06,EXPENSE,Credit Card,Sample transaction 6,243.06,2025-10,2025,10
+TXN00007,2025-10-23,Food,Groceries,Online Shop,162.27,EXPENSE,UPI,Sample transaction 7,162.27,2025-10,2025,10
+TXN00008,2025-04-30,Health,Clinic,Utility Provider,731.04,EXPENSE,Debit Card,Sample transaction 8,731.04,2025-04,2025,4
+TXN00009,2025-07-09,Travel,Metro,QuickMart,1769.46,EXPENSE,Net Banking,Sample transaction 9,1769.46,2025-07,2025,7
+TXN00010,2025-11-22,Food,Restaurant,Fuel Point,450.34,EXPENSE,Debit Card,Sample transaction 10,450.34,2025-11,2025,11
+TXN00011,2025-12-17,Travel,Fuel,Online Shop,237.91,REFUND,UPI,Sample transaction 11,-237.91,2025-12,2025,12
+TXN00012,2025-04-19,Education,Stationery,HealthPlus,2197.1,EXPENSE,Cash,Sample transaction 12,2197.1,2025-04,2025,4
+TXN00013,2025-11-26,Shopping,Household,Movie House,6010.91,EXPENSE,Cash,Sample transaction 13,6010.91,2025-11,2025,11
+TXN00014,2025-10-26,Travel,Cab,HealthPlus,2493.45,EXPENSE,UPI,Sample transaction 14,2493.45,2025-10,2025,10
+TXN00015,2025-01-25,Health,Pharmacy,Book Hub,1587.24,EXPENSE,Net Banking,Sample transaction 15,1587.24,2025-01,2025,1
+TXN00016,2025-02-02,Travel,Train,Fuel Point,2490.5,EXPENSE,UPI,Sample transaction 16,2490.5,2025-02,2025,2
+TXN00017,2025-12-15,Bills,Mobile,Metro Services,1728.74,EXPENSE,Cash,Sample transaction 17,1728.74,2025-12,2025,12
+TXN00018,2025-01-02,Others,Repairs,Metro Services,695.3,EXPENSE,Net Banking,Sample transaction 18,695.3,2025-01,2025,1
+TXN00019,2025-02-24,Health,Clinic,City Cafe,2112.09,EXPENSE,Debit Card,Sample transaction 19,2112.09,2025-02,2025,2
+TXN00020,2025-07-11,Entertainment,Movies,QuickMart,1517.41,EXPENSE,Credit Card,Sample transaction 20,1517.41,2025-07,2025,7
+TXN00021,2025-06-07,Food,Restaurant,QuickMart,2201.12,EXPENSE,Cash,Sample transaction 21,2201.12,2025-06,2025,6
+TXN00022,2025-02-05,Others,Repairs,HealthPlus,1926.29,EXPENSE,Net Banking,Sample transaction 22,1926.29,2025-02,2025,2
+TXN00023,2025-03-26,Food,Food Delivery,City Cafe,2412.69,EXPENSE,Credit Card,Sample transaction 23,2412.69,2025-03,2025,3
+TXN00024,2025-07-24,Others,Repairs,HealthPlus,964.88,EXPENSE,UPI,Sample transaction 24,964.88,2025-07,2025,7
+TXN00025,2025-05-07,Food,Cafe,Movie House,101.53,EXPENSE,Debit Card,Sample transaction 25,101.53,2025-05,2025,5
+TXN00026,2025-01-04,Food,Groceries,Utility Provider,610.91,EXPENSE,UPI,Sample transaction 26,610.91,2025-01,2025,1
+TXN00027,2025-09-21,Food,Food Delivery,Movie House,574.88,EXPENSE,Net Banking,Sample transaction 27,574.88,2025-09,2025,9
+TXN00028,2025-08-31,Food,Food Delivery,QuickMart,2028.37,EXPENSE,Cash,Sample transaction 28,2028.37,2025-08,2025,8
+TXN00029,2025-07-01,Travel,Bus,QuickMart,2166.4,EXPENSE,UPI,Sample transaction 29,2166.4,2025-07,2025,7
+TXN00030,2025-07-26,Bills,Electricity,Book Hub,1098.88,EXPENSE,Debit Card,Sample transaction 30,1098.88,2025-07,2025,7
+TXN00031,2025-05-23,Shopping,Clothing,Local Store,6918.52,EXPENSE,Net Banking,Sample transaction 31,6918.52,2025-05,2025,5
+TXN00032,2025-01-08,Others,Gifts,City Cafe,457.46,EXPENSE,Cash,Sample transaction 32,457.46,2025-01,2025,1
+TXN00033,2025-01-31,Food,Groceries,HealthPlus,2464.01,EXPENSE,Credit Card,Sample transaction 33,2464.01,2025-01,2025,1
+TXN00034,2025-08-05,Bills,Water,Movie House,1546.17,EXPENSE,Net Banking,Sample transaction 34,1546.17,2025-08,2025,8
+TXN00035,2025-02-01,Entertainment,Movies,Fuel Point,172.85,EXPENSE,Debit Card,Sample transaction 35,172.85,2025-02,2025,2
+TXN00036,2025-01-30,Others,Gifts,QuickMart,2135.79,EXPENSE,Debit Card,Sample transaction 36,2135.79,2025-01,2025,1
+TXN00037,2025-07-26,Food,Restaurant,QuickMart,1468.35,EXPENSE,Cash,Sample transaction 37,1468.35,2025-07,2025,7
+TXN00038,2025-12-03,Shopping,Household,City Cafe,1793.22,EXPENSE,Credit Card,Sample transaction 38,1793.22,2025-12,2025,12
+TXN00039,2025-07-22,Food,Cafe,QuickMart,1170.2,EXPENSE,UPI,Sample transaction 39,1170.2,2025-07,2025,7
+TXN00040,2025-08-23,Bills,Electricity,Utility Provider,1195.25,EXPENSE,UPI,Sample transaction 40,1195.25,2025-08,2025,8
+TXN00041,2025-05-06,Travel,Cab,Online Shop,1123.55,EXPENSE,Net Banking,Sample transaction 41,1123.55,2025-05,2025,5
+TXN00042,2025-12-01,Shopping,Household,Online Shop,1007.97,EXPENSE,UPI,Sample transaction 42,1007.97,2025-12,2025,12
+TXN00043,2025-02-24,Entertainment,Games,Utility Provider,717.25,EXPENSE,Debit Card,Sample transaction 43,717.25,2025-02,2025,2
+TXN00044,2025-12-18,Bills,Mobile,Local Store,1354.71,EXPENSE,UPI,Sample transaction 44,1354.71,2025-12,2025,12
+TXN00045,2025-11-21,Travel,Metro,Metro Services,158.01,EXPENSE,Credit Card,Sample transaction 45,158.01,2025-11,2025,11
+TXN00046,2025-03-24,Entertainment,Subscriptions,Metro Services,1424.22,EXPENSE,Net Banking,Sample transaction 46,1424.22,2025-03,2025,3
+TXN00047,2025-01-19,Health,Fitness,Local Store,1403.69,EXPENSE,Credit Card,Sample transaction 47,1403.69,2025-01,2025,1
+TXN00048,2025-07-06,Education,Books,City Cafe,2252.37,EXPENSE,UPI,Sample transaction 48,2252.37,2025-07,2025,7
+TXN00049,2025-07-01,Entertainment,Subscriptions,City Cafe,2435.9,EXPENSE,Debit Card,Sample transaction 49,2435.9,2025-07,2025,7
+TXN00050,2025-04-01,Health,Pharmacy,Book Hub,489.43,EXPENSE,Debit Card,Sample transaction 50,489.43,2025-04,2025,4
+TXN00051,2025-05-17,Food,Groceries,HealthPlus,987.23,EXPENSE,Debit Card,Sample transaction 51,987.23,2025-05,2025,5
+TXN00052,2025-04-13,Entertainment,Subscriptions,City Cafe,906.66,EXPENSE,Debit Card,Sample transaction 52,906.66,2025-04,2025,4
+TXN00053,2025-01-13,Bills,Water,Online Shop,3930.28,EXPENSE,Credit Card,Sample transaction 53,3930.28,2025-01,2025,1
+TXN00054,2025-11-25,Shopping,Household,Metro Services,1099.67,EXPENSE,Net Banking,Sample transaction 54,1099.67,2025-11,2025,11
+TXN00055,2025-05-16,Food,Food Delivery,Book Hub,896.93,EXPENSE,Net Banking,Sample transaction 55,896.93,2025-05,2025,5
+TXN00056,2025-09-19,Food,Restaurant,Local Store,674.07,EXPENSE,Net Banking,Sample transaction 56,674.07,2025-09,2025,9
+TXN00057,2025-10-03,Bills,Internet,Utility Provider,593.89,EXPENSE,Net Banking,Sample transaction 57,593.89,2025-10,2025,10
+TXN00058,2025-06-10,Bills,Electricity,Book Hub,1561.35,EXPENSE,Credit Card,Sample transaction 58,1561.35,2025-06,2025,6
+TXN00059,2025-07-26,Bills,Internet,Metro Services,3092.7,EXPENSE,Net Banking,Sample transaction 59,3092.7,2025-07,2025,7
+TXN00060,2025-10-19,Travel,Train,City Cafe,2092.63,EXPENSE,Cash,Sample transaction 60,2092.63,2025-10,2025,10
+TXN00061,2025-10-24,Bills,Mobile,HealthPlus,2157.07,EXPENSE,Debit Card,Sample transaction 61,2157.07,2025-10,2025,10
+TXN00062,2025-12-04,Food,Cafe,City Cafe,278.8,EXPENSE,Credit Card,Sample transaction 62,278.8,2025-12,2025,12
+TXN00063,2025-04-26,Entertainment,Games,HealthPlus,109.84,EXPENSE,Net Banking,Sample transaction 63,109.84,2025-04,2025,4
+TXN00064,2025-02-07,Shopping,Electronics,Metro Services,3195.03,EXPENSE,UPI,Sample transaction 64,3195.03,2025-02,2025,2
+TXN00065,2025-02-24,Entertainment,Games,Fuel Point,480.92,EXPENSE,Cash,Sample transaction 65,480.92,2025-02,2025,2
+TXN00066,2025-01-26,Shopping,Clothing,Fuel Point,6451.05,EXPENSE,Net Banking,Sample transaction 66,6451.05,2025-01,2025,1
+TXN00067,2025-06-12,Others,Miscellaneous,Fuel Point,1551.0,EXPENSE,Cash,Sample transaction 67,1551.0,2025-06,2025,6
+TXN00068,2025-10-08,Shopping,Electronics,City Cafe,3902.46,EXPENSE,Credit Card,Sample transaction 68,3902.46,2025-10,2025,10
+TXN00069,2025-09-24,Shopping,Electronics,Online Shop,804.37,EXPENSE,Credit Card,Sample transaction 69,804.37,2025-09,2025,9
+TXN00070,2025-06-13,Education,Books,Metro Services,389.02,EXPENSE,Debit Card,Sample transaction 70,389.02,2025-06,2025,6
+TXN00071,2025-02-02,Travel,Metro,City Cafe,1379.4,EXPENSE,Cash,Sample transaction 71,1379.4,2025-02,2025,2
+TXN00072,2025-07-19,Education,Stationery,Movie House,1724.73,REFUND,Cash,Sample transaction 72,-1724.73,2025-07,2025,7
+TXN00073,2025-09-02,Food,Cafe,Book Hub,781.6,EXPENSE,Net Banking,Sample transaction 73,781.6,2025-09,2025,9
+TXN00074,2025-10-07,Entertainment,Games,HealthPlus,1246.16,EXPENSE,UPI,Sample transaction 74,1246.16,2025-10,2025,10
+TXN00075,2025-07-19,Travel,Bus,Metro Services,1824.24,EXPENSE,Net Banking,Sample transaction 75,1824.24,2025-07,2025,7
+TXN00076,2025-10-01,Food,Food Delivery,QuickMart,1500.14,EXPENSE,Cash,Sample transaction 76,1500.14,2025-10,2025,10
+TXN00077,2025-03-11,Health,Pharmacy,City Cafe,173.2,EXPENSE,Cash,Sample transaction 77,173.2,2025-03,2025,3
+TXN00078,2025-06-17,Travel,Bus,Book Hub,731.73,EXPENSE,Credit Card,Sample transaction 78,731.73,2025-06,2025,6
+TXN00079,2025-02-11,Shopping,Clothing,Local Store,2929.69,EXPENSE,UPI,Sample transaction 79,2929.69,2025-02,2025,2
+TXN00080,2025-05-07,Food,Groceries,HealthPlus,1572.27,EXPENSE,UPI,Sample transaction 80,1572.27,2025-05,2025,5
+TXN00081,2025-10-16,Education,Course,Metro Services,1763.69,EXPENSE,Net Banking,Sample transaction 81,1763.69,2025-10,2025,10
+TXN00082,2025-11-07,Others,Repairs,Online Shop,330.61,EXPENSE,UPI,Sample transaction 82,330.61,2025-11,2025,11
+TXN00083,2025-10-24,Food,Cafe,Book Hub,1460.7,EXPENSE,Cash,Sample transaction 83,1460.7,2025-10,2025,10
+TXN00084,2025-04-12,Food,Restaurant,Movie House,299.66,EXPENSE,UPI,Sample transaction 84,299.66,2025-04,2025,4
+TXN00085,2025-10-17,Entertainment,Events,QuickMart,1355.23,EXPENSE,Net Banking,Sample transaction 85,1355.23,2025-10,2025,10
+TXN00086,2025-11-28,Travel,Bus,Utility Provider,2064.71,EXPENSE,Cash,Sample transaction 86,2064.71,2025-11,2025,11
+TXN00087,2025-12-29,Food,Restaurant,Online Shop,1847.8,EXPENSE,Net Banking,Sample transaction 87,1847.8,2025-12,2025,12
+TXN00088,2025-10-03,Entertainment,Subscriptions,Online Shop,1117.16,EXPENSE,Credit Card,Sample transaction 88,1117.16,2025-10,2025,10
+TXN00089,2025-05-06,Health,Pharmacy,HealthPlus,733.37,EXPENSE,Net Banking,Sample transaction 89,733.37,2025-05,2025,5
+TXN00090,2025-11-09,Bills,Mobile,City Cafe,3874.0,EXPENSE,Credit Card,Sample transaction 90,3874.0,2025-11,2025,11
+TXN00091,2025-05-13,Travel,Train,Local Store,1767.9,EXPENSE,Net Banking,Sample transaction 91,1767.9,2025-05,2025,5
+TXN00092,2025-04-08,Food,Food Delivery,HealthPlus,1247.02,EXPENSE,Cash,Sample transaction 92,1247.02,2025-04,2025,4
+TXN00093,2025-08-18,Entertainment,Movies,City Cafe,770.88,EXPENSE,Credit Card,Sample transaction 93,770.88,2025-08,2025,8
+TXN00094,2025-12-06,Shopping,Personal Care,Fuel Point,2881.31,EXPENSE,Credit Card,Sample transaction 94,2881.31,2025-12,2025,12
+TXN00095,2025-06-30,Bills,Mobile,Utility Provider,1268.26,EXPENSE,UPI,Sample transaction 95,1268.26,2025-06,2025,6
+TXN00096,2025-10-02,Others,Repairs,HealthPlus,503.62,EXPENSE,Credit Card,Sample transaction 96,503.62,2025-10,2025,10
+TXN00097,2025-10-29,Others,Repairs,City Cafe,1512.14,EXPENSE,Credit Card,Sample transaction 97,1512.14,2025-10,2025,10
+TXN00098,2025-04-27,Travel,Metro,Online Shop,84.66,EXPENSE,UPI,Sample transaction 98,84.66,2025-04,2025,4
+TXN00099,2025-01-28,Shopping,Electronics,Local Store,6071.78,EXPENSE,Net Banking,Sample transaction 99,6071.78,2025-01,2025,1
+TXN00100,2025-05-26,Shopping,Personal Care,HealthPlus,7730.88,EXPENSE,UPI,Sample transaction 100,7730.88,2025-05,2025,5
+TXN00101,2025-02-03,Travel,Fuel,Metro Services,1463.7,EXPENSE,Debit Card,Sample transaction 101,1463.7,2025-02,2025,2
+TXN00102,2025-10-16,Education,Books,Book Hub,2485.1,EXPENSE,Net Banking,Sample transaction 102,2485.1,2025-10,2025,10
+TXN00103,2025-11-02,Entertainment,Games,HealthPlus,1950.45,EXPENSE,Credit Card,Sample transaction 103,1950.45,2025-11,2025,11
+TXN00104,2025-10-29,Others,Miscellaneous,QuickMart,1443.14,EXPENSE,Debit Card,Sample transaction 104,1443.14,2025-10,2025,10
+TXN00105,2025-11-17,Food,Groceries,QuickMart,434.79,EXPENSE,Debit Card,Sample transaction 105,434.79,2025-11,2025,11
+TXN00106,2025-01-02,Travel,Train,Online Shop,447.92,REFUND,Cash,Sample transaction 106,-447.92,2025-01,2025,1
+TXN00107,2025-02-06,Bills,Mobile,City Cafe,2925.24,EXPENSE,Cash,Sample transaction 107,2925.24,2025-02,2025,2
+TXN00108,2025-02-28,Shopping,Electronics,Metro Services,6647.72,EXPENSE,Credit Card,Sample transaction 108,6647.72,2025-02,2025,2
+TXN00109,2025-11-01,Entertainment,Events,Online Shop,1125.93,EXPENSE,Cash,Sample transaction 109,1125.93,2025-11,2025,11
+TXN00110,2025-05-20,Shopping,Personal Care,Utility Provider,4864.69,EXPENSE,Net Banking,Sample transaction 110,4864.69,2025-05,2025,5
+TXN00111,2025-05-09,Food,Restaurant,Movie House,2406.68,EXPENSE,Net Banking,Sample transaction 111,2406.68,2025-05,2025,5
+TXN00112,2025-01-11,Others,Repairs,Metro Services,2062.48,EXPENSE,Cash,Sample transaction 112,2062.48,2025-01,2025,1
+TXN00113,2025-09-23,Bills,Mobile,HealthPlus,2758.38,EXPENSE,UPI,Sample transaction 113,2758.38,2025-09,2025,9
+TXN00114,2025-08-29,Travel,Metro,Metro Services,836.59,EXPENSE,Credit Card,Sample transaction 114,836.59,2025-08,2025,8
+TXN00115,2025-07-30,Bills,Mobile,Local Store,1981.9,EXPENSE,Cash,Sample transaction 115,1981.9,2025-07,2025,7
+TXN00116,2025-02-15,Travel,Metro,Fuel Point,334.01,EXPENSE,UPI,Sample transaction 116,334.01,2025-02,2025,2
+TXN00117,2025-12-03,Health,Clinic,Utility Provider,1062.46,EXPENSE,Net Banking,Sample transaction 117,1062.46,2025-12,2025,12
+TXN00118,2025-09-13,Bills,Electricity,HealthPlus,2606.72,EXPENSE,Cash,Sample transaction 118,2606.72,2025-09,2025,9
+TXN00119,2025-03-04,Food,Restaurant,Local Store,1788.97,EXPENSE,Net Banking,Sample transaction 119,1788.97,2025-03,2025,3
+TXN00120,2025-07-28,Food,Groceries,Metro Services,1180.55,EXPENSE,Cash,Sample transaction 120,1180.55,2025-07,2025,7
+TXN00121,2025-05-30,Shopping,Household,HealthPlus,3963.5,EXPENSE,Net Banking,Sample transaction 121,3963.5,2025-05,2025,5
+TXN00122,2025-03-16,Travel,Train,QuickMart,1295.19,EXPENSE,Credit Card,Sample transaction 122,1295.19,2025-03,2025,3
+TXN00123,2025-08-01,Travel,Train,Movie House,447.85,REFUND,Net Banking,Sample transaction 123,-447.85,2025-08,2025,8
+TXN00124,2025-12-04,Shopping,Electronics,Fuel Point,3977.86,EXPENSE,Cash,Sample transaction 124,3977.86,2025-12,2025,12
+TXN00125,2025-08-22,Education,Books,Book Hub,2452.9,EXPENSE,Debit Card,Sample transaction 125,2452.9,2025-08,2025,8
+TXN00126,2025-07-30,Food,Food Delivery,Book Hub,1777.81,EXPENSE,Debit Card,Sample transaction 126,1777.81,2025-07,2025,7
+TXN00127,2025-09-11,Others,Gifts,QuickMart,1280.61,EXPENSE,Cash,Sample transaction 127,1280.61,2025-09,2025,9
+TXN00128,2025-02-21,Shopping,Personal Care,Metro Services,1324.41,EXPENSE,UPI,Sample transaction 128,1324.41,2025-02,2025,2
+TXN00129,2025-08-29,Entertainment,Events,QuickMart,879.48,EXPENSE,Credit Card,Sample transaction 129,879.48,2025-08,2025,8
+TXN00130,2025-12-12,Health,Clinic,HealthPlus,2387.64,EXPENSE,Net Banking,Sample transaction 130,2387.64,2025-12,2025,12
+TXN00131,2025-01-19,Bills,Internet,QuickMart,4167.9,EXPENSE,Cash,Sample transaction 131,4167.9,2025-01,2025,1
+TXN00132,2025-02-20,Entertainment,Movies,Local Store,1137.01,EXPENSE,UPI,Sample transaction 132,1137.01,2025-02,2025,2
+TXN00133,2025-06-16,Entertainment,Events,City Cafe,928.24,EXPENSE,Net Banking,Sample transaction 133,928.24,2025-06,2025,6
+TXN00134,2025-07-30,Shopping,Electronics,Movie House,815.95,EXPENSE,Debit Card,Sample transaction 134,815.95,2025-07,2025,7
+TXN00135,2025-09-12,Education,Books,HealthPlus,618.86,EXPENSE,Credit Card,Sample transaction 135,618.86,2025-09,2025,9
+TXN00136,2025-12-08,Food,Food Delivery,Metro Services,2257.96,EXPENSE,UPI,Sample transaction 136,2257.96,2025-12,2025,12
+TXN00137,2025-08-15,Education,Stationery,Online Shop,782.93,EXPENSE,Cash,Sample transaction 137,782.93,2025-08,2025,8
+TXN00138,2025-06-04,Food,Food Delivery,Book Hub,2140.67,EXPENSE,Net Banking,Sample transaction 138,2140.67,2025-06,2025,6
+TXN00139,2025-07-03,Shopping,Household,Local Store,6674.29,EXPENSE,Net Banking,Sample transaction 139,6674.29,2025-07,2025,7
+TXN00140,2025-12-18,Entertainment,Movies,Online Shop,2281.01,EXPENSE,Debit Card,Sample transaction 140,2281.01,2025-12,2025,12
+TXN00141,2025-11-07,Entertainment,Games,Metro Services,1609.71,EXPENSE,UPI,Sample transaction 141,1609.71,2025-11,2025,11
+TXN00142,2025-11-18,Bills,Mobile,Metro Services,440.13,EXPENSE,UPI,Sample transaction 142,440.13,2025-11,2025,11
+TXN00143,2025-06-01,Travel,Bus,Fuel Point,480.32,EXPENSE,Credit Card,Sample transaction 143,480.32,2025-06,2025,6
+TXN00144,2025-09-29,Shopping,Household,HealthPlus,2204.37,EXPENSE,Credit Card,Sample transaction 144,2204.37,2025-09,2025,9
+TXN00145,2025-06-23,Entertainment,Subscriptions,City Cafe,2409.09,EXPENSE,Cash,Sample transaction 145,2409.09,2025-06,2025,6
+TXN00146,2025-10-13,Travel,Bus,HealthPlus,84.1,EXPENSE,Credit Card,Sample transaction 146,84.1,2025-10,2025,10
+TXN00147,2025-12-11,Entertainment,Events,Utility Provider,1482.17,EXPENSE,UPI,Sample transaction 147,1482.17,2025-12,2025,12
+TXN00148,2025-12-12,Food,Groceries,Utility Provider,1567.89,EXPENSE,Net Banking,Sample transaction 148,1567.89,2025-12,2025,12
+TXN00149,2025-04-24,Bills,Water,Metro Services,1569.2,EXPENSE,UPI,Sample transaction 149,1569.2,2025-04,2025,4
+TXN00150,2025-01-20,Travel,Bus,Fuel Point,334.5,EXPENSE,Debit Card,Sample transaction 150,334.5,2025-01,2025,1
+TXN00151,2025-07-18,Shopping,Personal Care,QuickMart,5867.47,EXPENSE,Cash,Sample transaction 151,5867.47,2025-07,2025,7
+TXN00152,2025-11-12,Travel,Metro,HealthPlus,130.15,EXPENSE,Cash,Sample transaction 152,130.15,2025-11,2025,11
+TXN00153,2025-05-01,Health,Pharmacy,Utility Provider,2453.27,EXPENSE,UPI,Sample transaction 153,2453.27,2025-05,2025,5
+TXN00154,2025-07-23,Travel,Fuel,QuickMart,2375.08,EXPENSE,Debit Card,Sample transaction 154,2375.08,2025-07,2025,7
+TXN00155,2025-11-25,Bills,Electricity,Movie House,1700.74,EXPENSE,Debit Card,Sample transaction 155,1700.74,2025-11,2025,11
+TXN00156,2025-02-05,Health,Fitness,City Cafe,557.54,EXPENSE,Credit Card,Sample transaction 156,557.54,2025-02,2025,2
+TXN00157,2025-03-17,Entertainment,Movies,Metro Services,729.32,EXPENSE,Net Banking,Sample transaction 157,729.32,2025-03,2025,3
+TXN00158,2025-05-09,Entertainment,Movies,City Cafe,348.8,REFUND,Net Banking,Sample transaction 158,-348.8,2025-05,2025,5
+TXN00159,2025-06-15,Food,Cafe,Fuel Point,178.38,EXPENSE,UPI,Sample transaction 159,178.38,2025-06,2025,6
+TXN00160,2025-02-02,Shopping,Household,Movie House,1050.62,EXPENSE,UPI,Sample transaction 160,1050.62,2025-02,2025,2
+TXN00161,2025-12-04,Shopping,Personal Care,Book Hub,442.97,EXPENSE,Cash,Sample transaction 161,442.97,2025-12,2025,12
+TXN00162,2025-12-18,Food,Food Delivery,Movie House,230.05,EXPENSE,Debit Card,Sample transaction 162,230.05,2025-12,2025,12
+TXN00163,2025-02-03,Food,Cafe,Online Shop,983.22,EXPENSE,Cash,Sample transaction 163,983.22,2025-02,2025,2
+TXN00164,2025-09-16,Bills,Electricity,Fuel Point,780.54,EXPENSE,Debit Card,Sample transaction 164,780.54,2025-09,2025,9
+TXN00165,2025-08-09,Shopping,Electronics,QuickMart,6653.87,EXPENSE,Credit Card,Sample transaction 165,6653.87,2025-08,2025,8
+TXN00166,2025-08-07,Travel,Metro,HealthPlus,967.04,EXPENSE,UPI,Sample transaction 166,967.04,2025-08,2025,8
+TXN00167,2025-02-16,Health,Pharmacy,Utility Provider,1108.1,EXPENSE,Debit Card,Sample transaction 167,1108.1,2025-02,2025,2
+TXN00168,2025-10-12,Food,Cafe,Book Hub,1691.53,EXPENSE,UPI,Sample transaction 168,1691.53,2025-10,2025,10
+TXN00169,2025-05-28,Bills,Mobile,HealthPlus,2431.13,EXPENSE,Debit Card,Sample transaction 169,2431.13,2025-05,2025,5
+TXN00170,2025-02-25,Travel,Train,Movie House,950.52,EXPENSE,Debit Card,Sample transaction 170,950.52,2025-02,2025,2
+TXN00171,2025-08-08,Health,Fitness,Local Store,1553.25,EXPENSE,Net Banking,Sample transaction 171,1553.25,2025-08,2025,8
+TXN00172,2025-12-03,Health,Clinic,Online Shop,120.94,EXPENSE,Credit Card,Sample transaction 172,120.94,2025-12,2025,12
+TXN00173,2025-06-29,Food,Restaurant,Metro Services,1437.49,EXPENSE,UPI,Sample transaction 173,1437.49,2025-06,2025,6
+TXN00174,2025-02-16,Entertainment,Games,Metro Services,971.68,EXPENSE,Credit Card,Sample transaction 174,971.68,2025-02,2025,2
+TXN00175,2025-06-09,Bills,Electricity,Local Store,953.44,EXPENSE,UPI,Sample transaction 175,953.44,2025-06,2025,6
+TXN00176,2025-05-20,Shopping,Personal Care,Fuel Point,3647.94,EXPENSE,UPI,Sample transaction 176,3647.94,2025-05,2025,5
+TXN00177,2025-06-26,Travel,Metro,Fuel Point,1711.63,EXPENSE,Credit Card,Sample transaction 177,1711.63,2025-06,2025,6
+TXN00178,2025-01-24,Food,Groceries,City Cafe,68.83,EXPENSE,Debit Card,Sample transaction 178,68.83,2025-01,2025,1
+TXN00179,2025-05-11,Travel,Fuel,Metro Services,68.94,EXPENSE,Debit Card,Sample transaction 179,68.94,2025-05,2025,5
+TXN00180,2025-07-14,Shopping,Electronics,QuickMart,6700.16,EXPENSE,Cash,Sample transaction 180,6700.16,2025-07,2025,7
+TXN00181,2025-01-22,Travel,Bus,Movie House,2306.85,EXPENSE,Cash,Sample transaction 181,2306.85,2025-01,2025,1
+TXN00182,2025-10-21,Travel,Bus,Utility Provider,759.31,EXPENSE,Debit Card,Sample transaction 182,759.31,2025-10,2025,10
+TXN00183,2025-11-13,Shopping,Household,Movie House,6786.98,EXPENSE,Cash,Sample transaction 183,6786.98,2025-11,2025,11
+TXN00184,2025-09-26,Food,Cafe,Metro Services,1877.22,EXPENSE,UPI,Sample transaction 184,1877.22,2025-09,2025,9
+TXN00185,2025-09-19,Bills,Internet,Metro Services,1767.38,EXPENSE,Debit Card,Sample transaction 185,1767.38,2025-09,2025,9
+TXN00186,2025-02-22,Food,Restaurant,QuickMart,475.07,EXPENSE,Debit Card,Sample transaction 186,475.07,2025-02,2025,2
+TXN00187,2025-11-18,Shopping,Personal Care,Movie House,7079.98,EXPENSE,Credit Card,Sample transaction 187,7079.98,2025-11,2025,11
+TXN00188,2025-11-18,Travel,Bus,Online Shop,217.3,EXPENSE,Credit Card,Sample transaction 188,217.3,2025-11,2025,11
+TXN00189,2025-10-30,Food,Groceries,Local Store,810.5,EXPENSE,Credit Card,Sample transaction 189,810.5,2025-10,2025,10
+TXN00190,2025-05-27,Food,Groceries,HealthPlus,1556.77,EXPENSE,Net Banking,Sample transaction 190,1556.77,2025-05,2025,5
+TXN00191,2025-10-11,Others,Repairs,Movie House,2244.9,EXPENSE,Debit Card,Sample transaction 191,2244.9,2025-10,2025,10
+TXN00192,2025-06-14,Bills,Internet,Utility Provider,2192.2,EXPENSE,UPI,Sample transaction 192,2192.2,2025-06,2025,6
+TXN00193,2025-09-16,Bills,Electricity,Fuel Point,2138.58,EXPENSE,Net Banking,Sample transaction 193,2138.58,2025-09,2025,9
+TXN00194,2025-03-23,Travel,Metro,Movie House,999.17,EXPENSE,UPI,Sample transaction 194,999.17,2025-03,2025,3
+TXN00195,2025-11-20,Bills,Electricity,Online Shop,2643.45,EXPENSE,Net Banking,Sample transaction 195,2643.45,2025-11,2025,11
+TXN00196,2025-03-18,Travel,Train,Online Shop,1675.85,EXPENSE,Cash,Sample transaction 196,1675.85,2025-03,2025,3
+TXN00197,2025-03-08,Shopping,Clothing,Metro Services,3138.1,EXPENSE,Net Banking,Sample transaction 197,3138.1,2025-03,2025,3
+TXN00198,2025-02-17,Bills,Water,City Cafe,376.57,EXPENSE,Credit Card,Sample transaction 198,376.57,2025-02,2025,2
+TXN00199,2025-09-06,Food,Restaurant,QuickMart,429.62,EXPENSE,Net Banking,Sample transaction 199,429.62,2025-09,2025,9
+TXN00200,2025-10-04,Health,Fitness,Movie House,142.48,EXPENSE,Debit Card,Sample transaction 200,142.48,2025-10,2025,10
+TXN00201,2025-11-02,Travel,Cab,Movie House,493.07,EXPENSE,Debit Card,Sample transaction 201,493.07,2025-11,2025,11
+TXN00202,2025-08-13,Food,Cafe,HealthPlus,1707.09,EXPENSE,Net Banking,Sample transaction 202,1707.09,2025-08,2025,8
+TXN00203,2025-05-26,Entertainment,Subscriptions,HealthPlus,623.31,EXPENSE,Debit Card,Sample transaction 203,623.31,2025-05,2025,5
+TXN00204,2025-07-08,Bills,Water,Fuel Point,1483.44,EXPENSE,Cash,Sample transaction 204,1483.44,2025-07,2025,7
+TXN00205,2025-03-24,Entertainment,Games,HealthPlus,2188.85,EXPENSE,Credit Card,Sample transaction 205,2188.85,2025-03,2025,3
+TXN00206,2025-10-11,Education,Stationery,Online Shop,2122.44,EXPENSE,UPI,Sample transaction 206,2122.44,2025-10,2025,10
+TXN00207,2025-03-24,Travel,Train,City Cafe,411.0,EXPENSE,Cash,Sample transaction 207,411.0,2025-03,2025,3
+TXN00208,2025-06-28,Education,Course,City Cafe,180.48,EXPENSE,Cash,Sample transaction 208,180.48,2025-06,2025,6
+TXN00209,2025-02-11,Travel,Fuel,Utility Provider,830.78,EXPENSE,Debit Card,Sample transaction 209,830.78,2025-02,2025,2
+TXN00210,2025-03-12,Food,Food Delivery,HealthPlus,1755.38,EXPENSE,Cash,Sample transaction 210,1755.38,2025-03,2025,3
+TXN00211,2025-11-12,Food,Groceries,Metro Services,96.56,EXPENSE,Net Banking,Sample transaction 211,96.56,2025-11,2025,11
+TXN00212,2025-11-08,Shopping,Clothing,City Cafe,2053.59,EXPENSE,Cash,Sample transaction 212,2053.59,2025-11,2025,11
+TXN00213,2025-11-24,Entertainment,Subscriptions,HealthPlus,203.88,EXPENSE,Net Banking,Sample transaction 213,203.88,2025-11,2025,11
+TXN00214,2025-10-02,Food,Restaurant,Local Store,1810.43,EXPENSE,Net Banking,Sample transaction 214,1810.43,2025-10,2025,10
+TXN00215,2025-06-30,Food,Food Delivery,Fuel Point,508.92,EXPENSE,Credit Card,Sample transaction 215,508.92,2025-06,2025,6
+TXN00216,2025-02-04,Others,Repairs,Fuel Point,1292.95,EXPENSE,UPI,Sample transaction 216,1292.95,2025-02,2025,2
+TXN00217,2025-07-19,Health,Pharmacy,Online Shop,1607.39,EXPENSE,UPI,Sample transaction 217,1607.39,2025-07,2025,7
+TXN00218,2025-07-02,Entertainment,Events,QuickMart,640.76,EXPENSE,Net Banking,Sample transaction 218,640.76,2025-07,2025,7
+TXN00219,2025-06-20,Food,Cafe,Metro Services,1387.73,EXPENSE,Cash,Sample transaction 219,1387.73,2025-06,2025,6
+TXN00220,2025-12-23,Shopping,Electronics,HealthPlus,692.18,EXPENSE,UPI,Sample transaction 220,692.18,2025-12,2025,12
+TXN00221,2025-05-31,Food,Restaurant,Online Shop,2220.19,EXPENSE,Net Banking,Sample transaction 221,2220.19,2025-05,2025,5
+TXN00222,2025-07-23,Others,Repairs,City Cafe,1209.83,EXPENSE,Credit Card,Sample transaction 222,1209.83,2025-07,2025,7
+TXN00223,2025-07-02,Health,Pharmacy,QuickMart,2171.21,EXPENSE,Credit Card,Sample transaction 223,2171.21,2025-07,2025,7
+TXN00224,2025-08-12,Health,Fitness,Utility Provider,1127.35,EXPENSE,Debit Card,Sample transaction 224,1127.35,2025-08,2025,8
+TXN00225,2025-09-12,Bills,Mobile,Book Hub,2480.96,EXPENSE,UPI,Sample transaction 225,2480.96,2025-09,2025,9
+TXN00226,2025-08-09,Bills,Internet,Online Shop,1649.09,EXPENSE,Credit Card,Sample transaction 226,1649.09,2025-08,2025,8
+TXN00227,2025-08-17,Bills,Water,Utility Provider,2164.42,EXPENSE,Net Banking,Sample transaction 227,2164.42,2025-08,2025,8
+TXN00228,2025-08-11,Travel,Fuel,Utility Provider,233.85,EXPENSE,Net Banking,Sample transaction 228,233.85,2025-08,2025,8
+TXN00229,2025-12-14,Food,Groceries,HealthPlus,399.81,EXPENSE,UPI,Sample transaction 229,399.81,2025-12,2025,12
+TXN00230,2025-03-06,Food,Cafe,Local Store,937.27,EXPENSE,Net Banking,Sample transaction 230,937.27,2025-03,2025,3
+TXN00231,2025-03-20,Bills,Mobile,Fuel Point,3504.95,EXPENSE,Credit Card,Sample transaction 231,3504.95,2025-03,2025,3
+TXN00232,2025-07-23,Travel,Metro,Metro Services,661.55,EXPENSE,Cash,Sample transaction 232,661.55,2025-07,2025,7
+TXN00233,2025-09-23,Travel,Train,HealthPlus,338.51,EXPENSE,Debit Card,Sample transaction 233,338.51,2025-09,2025,9
+TXN00234,2025-11-10,Travel,Bus,QuickMart,540.44,EXPENSE,Cash,Sample transaction 234,540.44,2025-11,2025,11
+TXN00235,2025-03-30,Education,Course,Utility Provider,2493.29,EXPENSE,Credit Card,Sample transaction 235,2493.29,2025-03,2025,3
+TXN00236,2025-12-30,Food,Cafe,Metro Services,2233.76,EXPENSE,Credit Card,Sample transaction 236,2233.76,2025-12,2025,12
+TXN00237,2025-09-18,Food,Restaurant,HealthPlus,1990.56,EXPENSE,UPI,Sample transaction 237,1990.56,2025-09,2025,9
+TXN00238,2025-07-04,Shopping,Household,QuickMart,7867.49,EXPENSE,UPI,Sample transaction 238,7867.49,2025-07,2025,7
+TXN00239,2025-06-08,Travel,Bus,Movie House,1337.95,EXPENSE,UPI,Sample transaction 239,1337.95,2025-06,2025,6
+TXN00240,2025-03-06,Others,Repairs,Fuel Point,231.7,EXPENSE,Credit Card,Sample transaction 240,231.7,2025-03,2025,3
+TXN00241,2025-03-07,Health,Fitness,Metro Services,1617.5,EXPENSE,Cash,Sample transaction 241,1617.5,2025-03,2025,3
+TXN00242,2025-09-15,Education,Books,Online Shop,2086.91,EXPENSE,Debit Card,Sample transaction 242,2086.91,2025-09,2025,9
+TXN00243,2025-03-24,Travel,Cab,Online Shop,897.76,EXPENSE,UPI,Sample transaction 243,897.76,2025-03,2025,3
+TXN00244,2025-05-09,Food,Cafe,Fuel Point,356.67,EXPENSE,UPI,Sample transaction 244,356.67,2025-05,2025,5
+TXN00245,2025-09-15,Bills,Internet,Utility Provider,2922.81,EXPENSE,Net Banking,Sample transaction 245,2922.81,2025-09,2025,9
+TXN00246,2025-01-22,Health,Pharmacy,Movie House,249.0,EXPENSE,Credit Card,Sample transaction 246,249.0,2025-01,2025,1
+TXN00247,2025-11-30,Food,Food Delivery,Fuel Point,1147.31,REFUND,Credit Card,Sample transaction 247,-1147.31,2025-11,2025,11
+TXN00248,2025-11-25,Others,Miscellaneous,Book Hub,649.95,EXPENSE,Credit Card,Sample transaction 248,649.95,2025-11,2025,11
+TXN00249,2025-08-21,Food,Groceries,HealthPlus,437.3,EXPENSE,Debit Card,Sample transaction 249,437.3,2025-08,2025,8
+TXN00250,2025-06-24,Bills,Mobile,Utility Provider,1641.13,EXPENSE,Cash,Sample transaction 250,1641.13,2025-06,2025,6
+TXN00251,2025-03-08,Entertainment,Movies,Online Shop,831.83,EXPENSE,Cash,Sample transaction 251,831.83,2025-03,2025,3
+TXN00252,2025-05-07,Food,Groceries,Movie House,761.02,EXPENSE,Cash,Sample transaction 252,761.02,2025-05,2025,5
+TXN00253,2025-05-08,Others,Gifts,Utility Provider,2043.02,EXPENSE,Debit Card,Sample transaction 253,2043.02,2025-05,2025,5
+TXN00254,2025-03-23,Shopping,Personal Care,Fuel Point,1999.64,REFUND,Cash,Sample transaction 254,-1999.64,2025-03,2025,3
+TXN00255,2025-05-04,Food,Cafe,Movie House,169.21,EXPENSE,Cash,Sample transaction 255,169.21,2025-05,2025,5
+TXN00256,2025-05-27,Shopping,Clothing,Book Hub,7083.15,EXPENSE,Credit Card,Sample transaction 256,7083.15,2025-05,2025,5
+TXN00257,2025-01-24,Travel,Train,Online Shop,1426.45,EXPENSE,UPI,Sample transaction 257,1426.45,2025-01,2025,1
+TXN00258,2025-07-17,Shopping,Household,Metro Services,5061.28,EXPENSE,UPI,Sample transaction 258,5061.28,2025-07,2025,7
+TXN00259,2025-07-21,Travel,Metro,Metro Services,1416.69,EXPENSE,Debit Card,Sample transaction 259,1416.69,2025-07,2025,7
+TXN00260,2025-11-05,Shopping,Clothing,HealthPlus,1268.88,EXPENSE,Net Banking,Sample transaction 260,1268.88,2025-11,2025,11
+TXN00261,2025-08-22,Food,Restaurant,Metro Services,853.52,EXPENSE,Cash,Sample transaction 261,853.52,2025-08,2025,8
+TXN00262,2025-11-12,Entertainment,Events,Fuel Point,1504.63,EXPENSE,Net Banking,Sample transaction 262,1504.63,2025-11,2025,11
+TXN00263,2025-09-08,Bills,Mobile,QuickMart,369.88,EXPENSE,Cash,Sample transaction 263,369.88,2025-09,2025,9
+TXN00264,2025-10-26,Travel,Fuel,Movie House,1512.43,EXPENSE,Net Banking,Sample transaction 264,1512.43,2025-10,2025,10
+TXN00265,2025-04-27,Bills,Water,Book Hub,2941.91,EXPENSE,Debit Card,Sample transaction 265,2941.91,2025-04,2025,4
+TXN00266,2025-12-15,Food,Groceries,Book Hub,517.42,EXPENSE,Debit Card,Sample transaction 266,517.42,2025-12,2025,12
+TXN00267,2025-07-31,Bills,Water,Local Store,2868.21,EXPENSE,Debit Card,Sample transaction 267,2868.21,2025-07,2025,7
+TXN00268,2025-09-23,Food,Cafe,Book Hub,2495.4,EXPENSE,Credit Card,Sample transaction 268,2495.4,2025-09,2025,9
+TXN00269,2025-03-30,Shopping,Household,Online Shop,5471.77,EXPENSE,Net Banking,Sample transaction 269,5471.77,2025-03,2025,3
+TXN00270,2025-09-05,Food,Restaurant,Online Shop,733.57,EXPENSE,Credit Card,Sample transaction 270,733.57,2025-09,2025,9
+TXN00271,2025-12-27,Food,Food Delivery,Online Shop,826.75,EXPENSE,Credit Card,Sample transaction 271,826.75,2025-12,2025,12
+TXN00272,2025-03-04,Shopping,Personal Care,Metro Services,3277.35,EXPENSE,Credit Card,Sample transaction 272,3277.35,2025-03,2025,3
+TXN00273,2025-01-22,Travel,Fuel,Online Shop,898.59,EXPENSE,Cash,Sample transaction 273,898.59,2025-01,2025,1
+TXN00274,2025-04-20,Food,Cafe,Metro Services,2335.91,EXPENSE,UPI,Sample transaction 274,2335.91,2025-04,2025,4
+TXN00275,2025-11-12,Entertainment,Games,Fuel Point,644.02,EXPENSE,Debit Card,Sample transaction 275,644.02,2025-11,2025,11
+TXN00276,2025-11-23,Food,Groceries,QuickMart,1062.59,EXPENSE,Debit Card,Sample transaction 276,1062.59,2025-11,2025,11
+TXN00277,2025-01-03,Others,Gifts,HealthPlus,1046.92,EXPENSE,Cash,Sample transaction 277,1046.92,2025-01,2025,1
+TXN00278,2025-11-30,Food,Cafe,QuickMart,836.86,EXPENSE,Net Banking,Sample transaction 278,836.86,2025-11,2025,11
+TXN00279,2025-04-29,Shopping,Clothing,Metro Services,1565.51,EXPENSE,UPI,Sample transaction 279,1565.51,2025-04,2025,4
+TXN00280,2025-07-23,Entertainment,Games,Online Shop,2344.69,EXPENSE,UPI,Sample transaction 280,2344.69,2025-07,2025,7
+TXN00281,2025-01-05,Travel,Train,Online Shop,312.89,EXPENSE,Cash,Sample transaction 281,312.89,2025-01,2025,1
+TXN00282,2025-11-25,Shopping,Personal Care,Online Shop,1246.76,EXPENSE,Debit Card,Sample transaction 282,1246.76,2025-11,2025,11
+TXN00283,2025-02-27,Travel,Bus,Local Store,1638.3,EXPENSE,Credit Card,Sample transaction 283,1638.3,2025-02,2025,2
+TXN00284,2025-06-01,Shopping,Electronics,Book Hub,6877.94,EXPENSE,Net Banking,Sample transaction 284,6877.94,2025-06,2025,6
+TXN00285,2025-06-17,Food,Groceries,Utility Provider,502.71,EXPENSE,Debit Card,Sample transaction 285,502.71,2025-06,2025,6
+TXN00286,2025-01-04,Food,Restaurant,Utility Provider,1144.5,EXPENSE,Credit Card,Sample transaction 286,1144.5,2025-01,2025,1
+TXN00287,2025-10-26,Bills,Electricity,QuickMart,1810.12,EXPENSE,Cash,Sample transaction 287,1810.12,2025-10,2025,10
+TXN00288,2025-06-07,Food,Cafe,Online Shop,1741.21,EXPENSE,Credit Card,Sample transaction 288,1741.21,2025-06,2025,6
+TXN00289,2025-11-11,Food,Restaurant,Movie House,1221.55,EXPENSE,Credit Card,Sample transaction 289,1221.55,2025-11,2025,11
+TXN00290,2025-08-01,Bills,Water,City Cafe,3668.38,EXPENSE,Net Banking,Sample transaction 290,3668.38,2025-08,2025,8
+TXN00291,2025-02-11,Shopping,Household,Fuel Point,4600.52,EXPENSE,Net Banking,Sample transaction 291,4600.52,2025-02,2025,2
+TXN00292,2025-04-14,Shopping,Electronics,City Cafe,6864.99,EXPENSE,Net Banking,Sample transaction 292,6864.99,2025-04,2025,4
+TXN00293,2025-09-08,Food,Food Delivery,Fuel Point,2031.3,EXPENSE,Cash,Sample transaction 293,2031.3,2025-09,2025,9
+TXN00294,2025-08-22,Shopping,Personal Care,Local Store,918.27,REFUND,Debit Card,Sample transaction 294,-918.27,2025-08,2025,8
+TXN00295,2025-10-24,Food,Food Delivery,Local Store,894.1,EXPENSE,UPI,Sample transaction 295,894.1,2025-10,2025,10
+TXN00296,2025-08-30,Food,Food Delivery,Book Hub,490.95,EXPENSE,Credit Card,Sample transaction 296,490.95,2025-08,2025,8
+TXN00297,2025-07-15,Shopping,Personal Care,Fuel Point,5525.3,EXPENSE,Debit Card,Sample transaction 297,5525.3,2025-07,2025,7
+TXN00298,2025-12-01,Health,Pharmacy,Fuel Point,487.26,EXPENSE,Debit Card,Sample transaction 298,487.26,2025-12,2025,12
+TXN00299,2025-04-25,Health,Pharmacy,Fuel Point,2447.3,EXPENSE,Cash,Sample transaction 299,2447.3,2025-04,2025,4
+TXN00300,2025-09-30,Travel,Cab,Online Shop,656.4,EXPENSE,Debit Card,Sample transaction 300,656.4,2025-09,2025,9
+TXN00301,2025-02-27,Food,Food Delivery,Local Store,1556.56,EXPENSE,Debit Card,Sample transaction 301,1556.56,2025-02,2025,2
+TXN00302,2025-04-16,Food,Groceries,Local Store,1143.78,EXPENSE,Debit Card,Sample transaction 302,1143.78,2025-04,2025,4
+TXN00303,2025-01-23,Travel,Cab,Local Store,1372.41,EXPENSE,Debit Card,Sample transaction 303,1372.41,2025-01,2025,1
+TXN00304,2025-09-15,Others,Gifts,Utility Provider,2048.68,EXPENSE,Net Banking,Sample transaction 304,2048.68,2025-09,2025,9
+TXN00305,2025-11-03,Entertainment,Events,Fuel Point,630.41,EXPENSE,Debit Card,Sample transaction 305,630.41,2025-11,2025,11
+TXN00306,2025-07-31,Travel,Fuel,Metro Services,1413.96,EXPENSE,Cash,Sample transaction 306,1413.96,2025-07,2025,7
+TXN00307,2025-10-12,Shopping,Household,Utility Provider,5436.47,EXPENSE,Cash,Sample transaction 307,5436.47,2025-10,2025,10
+TXN00308,2025-07-29,Food,Food Delivery,City Cafe,500.5,EXPENSE,Debit Card,Sample transaction 308,500.5,2025-07,2025,7
+TXN00309,2025-06-03,Health,Pharmacy,Fuel Point,2024.15,EXPENSE,Cash,Sample transaction 309,2024.15,2025-06,2025,6
+TXN00310,2025-08-02,Shopping,Electronics,QuickMart,2188.97,EXPENSE,Cash,Sample transaction 310,2188.97,2025-08,2025,8
+TXN00311,2025-07-09,Food,Restaurant,Movie House,176.26,EXPENSE,Net Banking,Sample transaction 311,176.26,2025-07,2025,7
+TXN00312,2025-01-21,Health,Pharmacy,Fuel Point,2021.39,EXPENSE,Debit Card,Sample transaction 312,2021.39,2025-01,2025,1
+TXN00313,2025-09-03,Food,Cafe,City Cafe,792.81,EXPENSE,Debit Card,Sample transaction 313,792.81,2025-09,2025,9
+TXN00314,2025-03-02,Entertainment,Subscriptions,City Cafe,2290.38,EXPENSE,Cash,Sample transaction 314,2290.38,2025-03,2025,3
+TXN00315,2025-05-03,Shopping,Household,Online Shop,4362.47,EXPENSE,Credit Card,Sample transaction 315,4362.47,2025-05,2025,5
+TXN00316,2025-09-20,Health,Clinic,HealthPlus,291.59,EXPENSE,Credit Card,Sample transaction 316,291.59,2025-09,2025,9
+TXN00317,2025-04-15,Travel,Bus,Metro Services,162.0,EXPENSE,UPI,Sample transaction 317,162.0,2025-04,2025,4
+TXN00318,2025-05-14,Shopping,Personal Care,Movie House,1730.3,EXPENSE,Debit Card,Sample transaction 318,1730.3,2025-05,2025,5
+TXN00319,2025-09-13,Shopping,Household,HealthPlus,6608.42,EXPENSE,Cash,Sample transaction 319,6608.42,2025-09,2025,9
+TXN00320,2025-03-28,Entertainment,Events,HealthPlus,464.7,EXPENSE,Debit Card,Sample transaction 320,464.7,2025-03,2025,3
+TXN00321,2025-10-05,Others,Gifts,QuickMart,1333.66,EXPENSE,UPI,Sample transaction 321,1333.66,2025-10,2025,10
+TXN00322,2025-01-04,Travel,Cab,City Cafe,216.52,EXPENSE,Net Banking,Sample transaction 322,216.52,2025-01,2025,1
+TXN00323,2025-08-22,Travel,Train,HealthPlus,1612.44,EXPENSE,Cash,Sample transaction 323,1612.44,2025-08,2025,8
+TXN00324,2025-01-09,Food,Food Delivery,Online Shop,79.03,EXPENSE,Net Banking,Sample transaction 324,79.03,2025-01,2025,1
+TXN00325,2025-05-27,Food,Food Delivery,QuickMart,2025.11,EXPENSE,UPI,Sample transaction 325,2025.11,2025-05,2025,5
+TXN00326,2025-09-26,Food,Restaurant,Utility Provider,1568.46,EXPENSE,Credit Card,Sample transaction 326,1568.46,2025-09,2025,9
+TXN00327,2025-07-23,Food,Food Delivery,City Cafe,1174.54,EXPENSE,Credit Card,Sample transaction 327,1174.54,2025-07,2025,7
+TXN00328,2025-12-17,Health,Pharmacy,Local Store,1651.65,EXPENSE,UPI,Sample transaction 328,1651.65,2025-12,2025,12
+TXN00329,2025-07-27,Travel,Train,Metro Services,1216.21,EXPENSE,UPI,Sample transaction 329,1216.21,2025-07,2025,7
+TXN00330,2025-09-13,Health,Fitness,QuickMart,1971.72,EXPENSE,Net Banking,Sample transaction 330,1971.72,2025-09,2025,9
+TXN00331,2025-01-22,Food,Food Delivery,Online Shop,714.18,EXPENSE,Net Banking,Sample transaction 331,714.18,2025-01,2025,1
+TXN00332,2025-10-16,Bills,Internet,Movie House,1620.84,EXPENSE,Debit Card,Sample transaction 332,1620.84,2025-10,2025,10
+TXN00333,2025-12-31,Health,Pharmacy,Movie House,783.23,EXPENSE,Cash,Sample transaction 333,783.23,2025-12,2025,12
+TXN00334,2025-12-13,Education,Course,QuickMart,990.42,EXPENSE,Net Banking,Sample transaction 334,990.42,2025-12,2025,12
+TXN00335,2025-06-27,Food,Food Delivery,Movie House,618.75,EXPENSE,Net Banking,Sample transaction 335,618.75,2025-06,2025,6
+TXN00336,2025-11-01,Travel,Metro,HealthPlus,122.58,EXPENSE,Cash,Sample transaction 336,122.58,2025-11,2025,11
+TXN00337,2025-04-27,Travel,Bus,Book Hub,1108.03,EXPENSE,UPI,Sample transaction 337,1108.03,2025-04,2025,4
+TXN00338,2025-11-13,Travel,Cab,Metro Services,1797.12,EXPENSE,Cash,Sample transaction 338,1797.12,2025-11,2025,11
+TXN00339,2025-12-31,Entertainment,Games,QuickMart,1862.16,EXPENSE,UPI,Sample transaction 339,1862.16,2025-12,2025,12
+TXN00340,2025-01-03,Education,Course,Metro Services,931.8,EXPENSE,UPI,Sample transaction 340,931.8,2025-01,2025,1
+TXN00341,2025-04-06,Travel,Train,Local Store,1409.11,EXPENSE,UPI,Sample transaction 341,1409.11,2025-04,2025,4
+TXN00342,2025-07-01,Shopping,Household,QuickMart,296.26,EXPENSE,Net Banking,Sample transaction 342,296.26,2025-07,2025,7
+TXN00343,2025-05-05,Shopping,Electronics,Online Shop,1522.11,EXPENSE,Cash,Sample transaction 343,1522.11,2025-05,2025,5
+TXN00344,2025-03-16,Food,Food Delivery,QuickMart,726.11,EXPENSE,Credit Card,Sample transaction 344,726.11,2025-03,2025,3
+TXN00345,2025-05-09,Education,Stationery,City Cafe,1581.33,EXPENSE,Cash,Sample transaction 345,1581.33,2025-05,2025,5
+TXN00346,2025-02-24,Food,Groceries,Movie House,2374.62,EXPENSE,Cash,Sample transaction 346,2374.62,2025-02,2025,2
+TXN00347,2025-06-18,Shopping,Personal Care,Metro Services,6904.17,EXPENSE,Credit Card,Sample transaction 347,6904.17,2025-06,2025,6
+TXN00348,2025-06-14,Bills,Internet,Utility Provider,1046.08,EXPENSE,Credit Card,Sample transaction 348,1046.08,2025-06,2025,6
+TXN00349,2025-12-22,Bills,Internet,Utility Provider,1477.26,EXPENSE,UPI,Sample transaction 349,1477.26,2025-12,2025,12
+TXN00350,2025-10-16,Food,Restaurant,HealthPlus,1720.2,EXPENSE,Debit Card,Sample transaction 350,1720.2,2025-10,2025,10
+TXN00351,2025-08-13,Entertainment,Movies,Book Hub,2056.47,EXPENSE,Cash,Sample transaction 351,2056.47,2025-08,2025,8
+TXN00352,2025-03-13,Bills,Internet,Book Hub,947.4,EXPENSE,UPI,Sample transaction 352,947.4,2025-03,2025,3
+TXN00353,2025-08-18,Others,Miscellaneous,Book Hub,1476.5,EXPENSE,Net Banking,Sample transaction 353,1476.5,2025-08,2025,8
+TXN00354,2025-01-19,Entertainment,Events,Movie House,1769.0,EXPENSE,UPI,Sample transaction 354,1769.0,2025-01,2025,1
+TXN00355,2025-02-25,Entertainment,Events,Movie House,457.53,EXPENSE,Cash,Sample transaction 355,457.53,2025-02,2025,2
+TXN00356,2025-06-19,Others,Miscellaneous,City Cafe,309.56,EXPENSE,Net Banking,Sample transaction 356,309.56,2025-06,2025,6
+TXN00357,2025-09-23,Shopping,Electronics,Movie House,3250.85,EXPENSE,Net Banking,Sample transaction 357,3250.85,2025-09,2025,9
+TXN00358,2025-03-19,Travel,Fuel,QuickMart,1232.79,EXPENSE,UPI,Sample transaction 358,1232.79,2025-03,2025,3
+TXN00359,2025-03-14,Travel,Metro,HealthPlus,1165.56,EXPENSE,Credit Card,Sample transaction 359,1165.56,2025-03,2025,3
+TXN00360,2025-09-01,Food,Food Delivery,QuickMart,831.33,EXPENSE,UPI,Sample transaction 360,831.33,2025-09,2025,9
+TXN00361,2025-06-25,Bills,Internet,Fuel Point,3410.06,EXPENSE,Debit Card,Sample transaction 361,3410.06,2025-06,2025,6
+TXN00362,2025-06-19,Shopping,Personal Care,Book Hub,3359.37,EXPENSE,Cash,Sample transaction 362,3359.37,2025-06,2025,6
+TXN00363,2025-01-15,Entertainment,Games,Local Store,1151.46,EXPENSE,Debit Card,Sample transaction 363,1151.46,2025-01,2025,1
+TXN00364,2025-04-16,Travel,Fuel,Fuel Point,1464.5,EXPENSE,Debit Card,Sample transaction 364,1464.5,2025-04,2025,4
+TXN00365,2025-07-07,Travel,Bus,HealthPlus,329.19,EXPENSE,Net Banking,Sample transaction 365,329.19,2025-07,2025,7
+TXN00366,2025-11-24,Travel,Bus,Utility Provider,1547.71,EXPENSE,Credit Card,Sample transaction 366,1547.71,2025-11,2025,11
+TXN00367,2025-08-23,Bills,Mobile,Utility Provider,2778.71,EXPENSE,UPI,Sample transaction 367,2778.71,2025-08,2025,8
+TXN00368,2025-05-03,Travel,Cab,Book Hub,964.6,EXPENSE,Cash,Sample transaction 368,964.6,2025-05,2025,5
+TXN00369,2025-11-02,Food,Food Delivery,Fuel Point,1086.45,EXPENSE,Debit Card,Sample transaction 369,1086.45,2025-11,2025,11
+TXN00370,2025-10-12,Food,Cafe,HealthPlus,393.73,EXPENSE,Net Banking,Sample transaction 370,393.73,2025-10,2025,10
+TXN00371,2025-01-28,Health,Pharmacy,Book Hub,1237.29,EXPENSE,Net Banking,Sample transaction 371,1237.29,2025-01,2025,1
+TXN00372,2025-09-16,Bills,Water,HealthPlus,2045.65,EXPENSE,Debit Card,Sample transaction 372,2045.65,2025-09,2025,9
+TXN00373,2025-02-12,Shopping,Electronics,Metro Services,2343.85,EXPENSE,Cash,Sample transaction 373,2343.85,2025-02,2025,2
+TXN00374,2025-10-17,Entertainment,Subscriptions,QuickMart,1396.83,EXPENSE,Credit Card,Sample transaction 374,1396.83,2025-10,2025,10
+TXN00375,2025-10-06,Health,Clinic,HealthPlus,1378.01,EXPENSE,Net Banking,Sample transaction 375,1378.01,2025-10,2025,10
+TXN00376,2025-04-22,Others,Gifts,City Cafe,1853.17,EXPENSE,Credit Card,Sample transaction 376,1853.17,2025-04,2025,4
+TXN00377,2025-01-17,Shopping,Household,QuickMart,878.47,EXPENSE,Debit Card,Sample transaction 377,878.47,2025-01,2025,1
+TXN00378,2025-04-18,Entertainment,Events,Book Hub,2159.57,EXPENSE,Debit Card,Sample transaction 378,2159.57,2025-04,2025,4
+TXN00379,2025-11-12,Food,Restaurant,Movie House,2043.15,EXPENSE,Credit Card,Sample transaction 379,2043.15,2025-11,2025,11
+TXN00380,2025-09-30,Travel,Train,Online Shop,462.52,EXPENSE,Credit Card,Sample transaction 380,462.52,2025-09,2025,9
+TXN00381,2025-10-21,Food,Groceries,Book Hub,382.19,EXPENSE,UPI,Sample transaction 381,382.19,2025-10,2025,10
+TXN00382,2025-05-22,Health,Pharmacy,Metro Services,1768.49,EXPENSE,Credit Card,Sample transaction 382,1768.49,2025-05,2025,5
+TXN00383,2025-05-07,Entertainment,Subscriptions,Online Shop,1249.17,EXPENSE,Cash,Sample transaction 383,1249.17,2025-05,2025,5
+TXN00384,2025-07-12,Shopping,Clothing,Utility Provider,6048.46,EXPENSE,Cash,Sample transaction 384,6048.46,2025-07,2025,7
+TXN00385,2025-09-07,Travel,Fuel,QuickMart,2178.82,EXPENSE,Cash,Sample transaction 385,2178.82,2025-09,2025,9
+TXN00386,2025-11-22,Bills,Mobile,Book Hub,3641.85,EXPENSE,Debit Card,Sample transaction 386,3641.85,2025-11,2025,11
+TXN00387,2025-09-11,Food,Cafe,Movie House,877.5,EXPENSE,Cash,Sample transaction 387,877.5,2025-09,2025,9
+TXN00388,2025-06-25,Education,Books,HealthPlus,162.56,EXPENSE,UPI,Sample transaction 388,162.56,2025-06,2025,6
+TXN00389,2025-03-05,Education,Books,City Cafe,876.44,REFUND,Debit Card,Sample transaction 389,-876.44,2025-03,2025,3
+TXN00390,2025-11-29,Travel,Metro,QuickMart,278.68,EXPENSE,Credit Card,Sample transaction 390,278.68,2025-11,2025,11
+TXN00391,2025-12-07,Education,Books,City Cafe,176.88,EXPENSE,Cash,Sample transaction 391,176.88,2025-12,2025,12
+TXN00392,2025-12-02,Food,Groceries,Metro Services,52.66,EXPENSE,Net Banking,Sample transaction 392,52.66,2025-12,2025,12
+TXN00393,2025-04-26,Shopping,Personal Care,Book Hub,5625.66,EXPENSE,Debit Card,Sample transaction 393,5625.66,2025-04,2025,4
+TXN00394,2025-09-02,Food,Food Delivery,QuickMart,268.86,EXPENSE,Credit Card,Sample transaction 394,268.86,2025-09,2025,9
+TXN00395,2025-07-08,Health,Pharmacy,Metro Services,987.67,EXPENSE,Debit Card,Sample transaction 395,987.67,2025-07,2025,7
+TXN00396,2025-02-05,Shopping,Clothing,City Cafe,1480.11,EXPENSE,Debit Card,Sample transaction 396,1480.11,2025-02,2025,2
+TXN00397,2025-07-30,Bills,Water,QuickMart,664.09,EXPENSE,Net Banking,Sample transaction 397,664.09,2025-07,2025,7
+TXN00398,2025-07-16,Travel,Bus,Online Shop,820.53,EXPENSE,UPI,Sample transaction 398,820.53,2025-07,2025,7
+TXN00399,2025-05-08,Shopping,Household,Online Shop,5585.71,EXPENSE,Debit Card,Sample transaction 399,5585.71,2025-05,2025,5
+TXN00400,2025-09-23,Bills,Internet,City Cafe,1541.28,EXPENSE,Cash,Sample transaction 400,1541.28,2025-09,2025,9
+TXN00401,2025-07-17,Food,Food Delivery,Local Store,1613.3,EXPENSE,Credit Card,Sample transaction 401,1613.3,2025-07,2025,7
+TXN00402,2025-06-12,Food,Food Delivery,HealthPlus,945.26,EXPENSE,UPI,Sample transaction 402,945.26,2025-06,2025,6
+TXN00403,2025-01-09,Shopping,Clothing,Book Hub,510.65,EXPENSE,Net Banking,Sample transaction 403,510.65,2025-01,2025,1
+TXN00404,2025-05-27,Bills,Water,Fuel Point,1989.57,EXPENSE,Net Banking,Sample transaction 404,1989.57,2025-05,2025,5
+TXN00405,2025-03-20,Travel,Metro,Metro Services,243.6,EXPENSE,Net Banking,Sample transaction 405,243.6,2025-03,2025,3
+TXN00406,2025-06-17,Travel,Fuel,City Cafe,809.92,EXPENSE,UPI,Sample transaction 406,809.92,2025-06,2025,6
+TXN00407,2025-05-06,Food,Food Delivery,Local Store,334.17,EXPENSE,Credit Card,Sample transaction 407,334.17,2025-05,2025,5
+TXN00408,2025-12-08,Entertainment,Games,Local Store,342.64,EXPENSE,Debit Card,Sample transaction 408,342.64,2025-12,2025,12
+TXN00409,2025-09-12,Others,Repairs,Online Shop,1317.2,EXPENSE,Debit Card,Sample transaction 409,1317.2,2025-09,2025,9
+TXN00410,2025-07-10,Food,Cafe,Local Store,1845.69,EXPENSE,Credit Card,Sample transaction 410,1845.69,2025-07,2025,7
+TXN00411,2025-08-08,Travel,Fuel,QuickMart,694.23,EXPENSE,Cash,Sample transaction 411,694.23,2025-08,2025,8
+TXN00412,2025-08-22,Shopping,Clothing,Online Shop,4621.71,EXPENSE,UPI,Sample transaction 412,4621.71,2025-08,2025,8
+TXN00413,2025-10-21,Bills,Electricity,Local Store,2437.06,EXPENSE,Debit Card,Sample transaction 413,2437.06,2025-10,2025,10
+TXN00414,2025-01-24,Shopping,Personal Care,Local Store,1595.9,EXPENSE,Net Banking,Sample transaction 414,1595.9,2025-01,2025,1
+TXN00415,2025-12-02,Travel,Metro,Utility Provider,658.24,EXPENSE,Credit Card,Sample transaction 415,658.24,2025-12,2025,12
+TXN00416,2025-02-09,Shopping,Clothing,Fuel Point,7235.14,EXPENSE,UPI,Sample transaction 416,7235.14,2025-02,2025,2
+TXN00417,2025-07-25,Food,Food Delivery,Online Shop,2171.78,EXPENSE,Credit Card,Sample transaction 417,2171.78,2025-07,2025,7
+TXN00418,2025-02-14,Shopping,Clothing,Movie House,2474.44,EXPENSE,Debit Card,Sample transaction 418,2474.44,2025-02,2025,2
+TXN00419,2025-08-26,Travel,Bus,Fuel Point,2494.58,EXPENSE,Debit Card,Sample transaction 419,2494.58,2025-08,2025,8
+TXN00420,2025-03-19,Food,Food Delivery,Local Store,108.58,EXPENSE,Credit Card,Sample transaction 420,108.58,2025-03,2025,3
+TXN00421,2025-01-01,Entertainment,Subscriptions,QuickMart,2130.06,EXPENSE,Debit Card,Sample transaction 421,2130.06,2025-01,2025,1
+TXN00422,2025-09-29,Others,Miscellaneous,Metro Services,1255.47,EXPENSE,Credit Card,Sample transaction 422,1255.47,2025-09,2025,9
+TXN00423,2025-02-17,Food,Restaurant,Utility Provider,2248.35,EXPENSE,Cash,Sample transaction 423,2248.35,2025-02,2025,2
+TXN00424,2025-02-13,Shopping,Electronics,Local Store,3275.94,EXPENSE,Cash,Sample transaction 424,3275.94,2025-02,2025,2
+TXN00425,2025-12-06,Others,Gifts,Book Hub,764.61,EXPENSE,Credit Card,Sample transaction 425,764.61,2025-12,2025,12
+TXN00426,2025-06-12,Shopping,Electronics,Movie House,1781.16,EXPENSE,UPI,Sample transaction 426,1781.16,2025-06,2025,6
+TXN00427,2025-03-21,Food,Food Delivery,Fuel Point,1191.84,EXPENSE,Credit Card,Sample transaction 427,1191.84,2025-03,2025,3
+TXN00428,2025-04-17,Shopping,Personal Care,Online Shop,1135.33,EXPENSE,Net Banking,Sample transaction 428,1135.33,2025-04,2025,4
+TXN00429,2025-01-21,Food,Cafe,Utility Provider,413.39,EXPENSE,Cash,Sample transaction 429,413.39,2025-01,2025,1
+TXN00430,2025-09-20,Food,Cafe,Local Store,687.41,EXPENSE,Cash,Sample transaction 430,687.41,2025-09,2025,9
+TXN00431,2025-08-20,Shopping,Electronics,QuickMart,994.88,EXPENSE,UPI,Sample transaction 431,994.88,2025-08,2025,8
+TXN00432,2025-02-01,Health,Pharmacy,Utility Provider,370.25,EXPENSE,UPI,Sample transaction 432,370.25,2025-02,2025,2
+TXN00433,2025-10-26,Shopping,Clothing,HealthPlus,702.88,EXPENSE,Debit Card,Sample transaction 433,702.88,2025-10,2025,10
+TXN00434,2025-02-17,Education,Course,Local Store,350.19,EXPENSE,Debit Card,Sample transaction 434,350.19,2025-02,2025,2
+TXN00435,2025-10-21,Travel,Bus,Book Hub,1265.51,EXPENSE,Debit Card,Sample transaction 435,1265.51,2025-10,2025,10
+TXN00436,2025-07-01,Food,Restaurant,Metro Services,723.71,EXPENSE,UPI,Sample transaction 436,723.71,2025-07,2025,7
+TXN00437,2025-11-11,Bills,Internet,HealthPlus,2395.34,EXPENSE,UPI,Sample transaction 437,2395.34,2025-11,2025,11
+TXN00438,2025-02-14,Travel,Cab,Fuel Point,1077.13,EXPENSE,Debit Card,Sample transaction 438,1077.13,2025-02,2025,2
+TXN00439,2025-11-19,Others,Repairs,Utility Provider,1997.37,EXPENSE,Cash,Sample transaction 439,1997.37,2025-11,2025,11
+TXN00440,2025-10-06,Entertainment,Events,Book Hub,2286.06,EXPENSE,Credit Card,Sample transaction 440,2286.06,2025-10,2025,10
+TXN00441,2025-04-03,Food,Restaurant,Online Shop,121.79,EXPENSE,UPI,Sample transaction 441,121.79,2025-04,2025,4
+TXN00442,2025-08-30,Shopping,Electronics,Online Shop,981.05,EXPENSE,Net Banking,Sample transaction 442,981.05,2025-08,2025,8
+TXN00443,2025-01-29,Entertainment,Games,Book Hub,1460.45,EXPENSE,Credit Card,Sample transaction 443,1460.45,2025-01,2025,1
+TXN00444,2025-03-30,Food,Cafe,Movie House,2025.22,EXPENSE,UPI,Sample transaction 444,2025.22,2025-03,2025,3
+TXN00445,2025-12-27,Bills,Internet,HealthPlus,1090.58,EXPENSE,Net Banking,Sample transaction 445,1090.58,2025-12,2025,12
+TXN00446,2025-06-08,Food,Groceries,City Cafe,271.13,EXPENSE,UPI,Sample transaction 446,271.13,2025-06,2025,6
+TXN00447,2025-09-27,Shopping,Household,Metro Services,1771.42,EXPENSE,Credit Card,Sample transaction 447,1771.42,2025-09,2025,9
+TXN00448,2025-01-31,Food,Restaurant,Utility Provider,1947.2,EXPENSE,UPI,Sample transaction 448,1947.2,2025-01,2025,1
+TXN00449,2025-07-11,Bills,Water,Metro Services,1713.56,EXPENSE,Cash,Sample transaction 449,1713.56,2025-07,2025,7
+TXN00450,2025-11-24,Others,Repairs,Fuel Point,827.34,EXPENSE,Net Banking,Sample transaction 450,827.34,2025-11,2025,11
+TXN00451,2025-07-02,Food,Restaurant,Online Shop,977.04,EXPENSE,Debit Card,Sample transaction 451,977.04,2025-07,2025,7
+TXN00452,2025-04-01,Bills,Water,Metro Services,3537.49,EXPENSE,Net Banking,Sample transaction 452,3537.49,2025-04,2025,4
+TXN00453,2025-06-12,Education,Stationery,HealthPlus,591.19,EXPENSE,Debit Card,Sample transaction 453,591.19,2025-06,2025,6
+TXN00454,2025-06-19,Entertainment,Games,QuickMart,899.68,EXPENSE,Credit Card,Sample transaction 454,899.68,2025-06,2025,6
+TXN00455,2025-08-17,Food,Restaurant,Online Shop,661.38,EXPENSE,UPI,Sample transaction 455,661.38,2025-08,2025,8
+TXN00456,2025-01-01,Food,Food Delivery,Book Hub,1844.83,EXPENSE,Cash,Sample transaction 456,1844.83,2025-01,2025,1
+TXN00457,2025-07-13,Travel,Bus,Movie House,298.5,EXPENSE,Debit Card,Sample transaction 457,298.5,2025-07,2025,7
+TXN00458,2025-03-25,Shopping,Clothing,QuickMart,2685.99,EXPENSE,Credit Card,Sample transaction 458,2685.99,2025-03,2025,3
+TXN00459,2025-03-29,Health,Pharmacy,QuickMart,1843.36,EXPENSE,Credit Card,Sample transaction 459,1843.36,2025-03,2025,3
+TXN00460,2025-11-01,Others,Miscellaneous,Metro Services,1776.04,EXPENSE,Net Banking,Sample transaction 460,1776.04,2025-11,2025,11
+TXN00461,2025-08-11,Food,Groceries,Book Hub,861.18,EXPENSE,Net Banking,Sample transaction 461,861.18,2025-08,2025,8
+TXN00462,2025-10-04,Food,Cafe,Book Hub,778.63,EXPENSE,Net Banking,Sample transaction 462,778.63,2025-10,2025,10
+TXN00463,2025-10-09,Health,Pharmacy,Movie House,46.36,REFUND,Cash,Sample transaction 463,-46.36,2025-10,2025,10
+TXN00464,2025-04-13,Food,Restaurant,QuickMart,468.54,EXPENSE,Cash,Sample transaction 464,468.54,2025-04,2025,4
+TXN00465,2025-03-01,Travel,Bus,Online Shop,1203.81,EXPENSE,UPI,Sample transaction 465,1203.81,2025-03,2025,3
+TXN00466,2025-11-25,Shopping,Electronics,Local Store,3175.27,EXPENSE,Credit Card,Sample transaction 466,3175.27,2025-11,2025,11
+TXN00467,2025-08-14,Shopping,Electronics,QuickMart,4601.12,EXPENSE,UPI,Sample transaction 467,4601.12,2025-08,2025,8
+TXN00468,2025-12-09,Travel,Train,City Cafe,1064.27,EXPENSE,Net Banking,Sample transaction 468,1064.27,2025-12,2025,12
+TXN00469,2025-02-01,Health,Fitness,HealthPlus,1075.65,EXPENSE,Net Banking,Sample transaction 469,1075.65,2025-02,2025,2
+TXN00470,2025-05-01,Shopping,Clothing,Fuel Point,3723.54,REFUND,Net Banking,Sample transaction 470,-3723.54,2025-05,2025,5
+TXN00471,2025-12-13,Others,Gifts,Metro Services,344.69,EXPENSE,Debit Card,Sample transaction 471,344.69,2025-12,2025,12
+TXN00472,2025-04-19,Entertainment,Games,Book Hub,154.56,EXPENSE,Debit Card,Sample transaction 472,154.56,2025-04,2025,4
+TXN00473,2025-11-18,Food,Cafe,QuickMart,833.39,EXPENSE,UPI,Sample transaction 473,833.39,2025-11,2025,11
+TXN00474,2025-07-18,Shopping,Household,Local Store,4253.57,EXPENSE,Net Banking,Sample transaction 474,4253.57,2025-07,2025,7
+TXN00475,2025-10-28,Shopping,Personal Care,Movie House,1367.21,EXPENSE,UPI,Sample transaction 475,1367.21,2025-10,2025,10
+TXN00476,2025-02-24,Shopping,Clothing,Book Hub,6966.31,EXPENSE,Credit Card,Sample transaction 476,6966.31,2025-02,2025,2
+TXN00477,2025-07-16,Bills,Water,Movie House,1456.74,EXPENSE,Cash,Sample transaction 477,1456.74,2025-07,2025,7
+TXN00478,2025-01-20,Travel,Metro,HealthPlus,1741.76,EXPENSE,Credit Card,Sample transaction 478,1741.76,2025-01,2025,1
+TXN00479,2025-07-10,Food,Cafe,QuickMart,811.83,EXPENSE,Debit Card,Sample transaction 479,811.83,2025-07,2025,7
+TXN00480,2025-03-10,Travel,Bus,Book Hub,1946.38,EXPENSE,Net Banking,Sample transaction 480,1946.38,2025-03,2025,3
+TXN00481,2025-11-27,Food,Food Delivery,HealthPlus,567.91,EXPENSE,Net Banking,Sample transaction 481,567.91,2025-11,2025,11
+TXN00482,2025-07-11,Health,Fitness,Fuel Point,1989.15,EXPENSE,Cash,Sample transaction 482,1989.15,2025-07,2025,7
+TXN00483,2025-03-11,Entertainment,Movies,City Cafe,475.66,EXPENSE,UPI,Sample transaction 483,475.66,2025-03,2025,3
+TXN00484,2025-05-08,Food,Groceries,Online Shop,2299.18,EXPENSE,Credit Card,Sample transaction 484,2299.18,2025-05,2025,5
+TXN00485,2025-08-26,Shopping,Clothing,HealthPlus,2087.12,EXPENSE,Debit Card,Sample transaction 485,2087.12,2025-08,2025,8
+TXN00486,2025-08-31,Shopping,Household,QuickMart,6733.7,EXPENSE,Credit Card,Sample transaction 486,6733.7,2025-08,2025,8
+TXN00487,2025-01-15,Travel,Cab,City Cafe,2141.86,EXPENSE,Debit Card,Sample transaction 487,2141.86,2025-01,2025,1
+TXN00488,2025-11-28,Food,Restaurant,Local Store,709.25,EXPENSE,UPI,Sample transaction 488,709.25,2025-11,2025,11
+TXN00489,2025-08-31,Education,Stationery,City Cafe,474.34,EXPENSE,Credit Card,Sample transaction 489,474.34,2025-08,2025,8
+TXN00490,2025-11-08,Entertainment,Events,Online Shop,1796.21,EXPENSE,Cash,Sample transaction 490,1796.21,2025-11,2025,11
+TXN00491,2025-07-12,Health,Clinic,Fuel Point,667.4,EXPENSE,Net Banking,Sample transaction 491,667.4,2025-07,2025,7
+TXN00492,2025-07-23,Shopping,Clothing,Utility Provider,5366.37,EXPENSE,Net Banking,Sample transaction 492,5366.37,2025-07,2025,7
+TXN00493,2025-11-28,Shopping,Household,Online Shop,1043.22,EXPENSE,Credit Card,Sample transaction 493,1043.22,2025-11,2025,11
+TXN00494,2025-05-22,Food,Cafe,City Cafe,511.48,EXPENSE,UPI,Sample transaction 494,511.48,2025-05,2025,5
+TXN00495,2025-11-04,Travel,Metro,HealthPlus,1717.85,EXPENSE,Credit Card,Sample transaction 495,1717.85,2025-11,2025,11
+TXN00496,2025-05-13,Education,Course,Movie House,1001.27,EXPENSE,Debit Card,Sample transaction 496,1001.27,2025-05,2025,5
+TXN00497,2025-06-25,Bills,Internet,Utility Provider,2980.92,EXPENSE,Net Banking,Sample transaction 497,2980.92,2025-06,2025,6
+TXN00498,2025-06-03,Health,Fitness,QuickMart,2197.41,EXPENSE,Cash,Sample transaction 498,2197.41,2025-06,2025,6
+TXN00499,2025-03-07,Entertainment,Games,QuickMart,2369.96,EXPENSE,Debit Card,Sample transaction 499,2369.96,2025-03,2025,3
+TXN00500,2025-07-01,Food,Cafe,Utility Provider,1080.16,EXPENSE,Credit Card,Sample transaction 500,1080.16,2025-07,2025,7
+TXN00501,2025-10-27,Travel,Fuel,Movie House,1202.81,EXPENSE,Net Banking,Sample transaction 501,1202.81,2025-10,2025,10
+TXN00502,2025-11-14,Food,Restaurant,Book Hub,1276.17,EXPENSE,Net Banking,Sample transaction 502,1276.17,2025-11,2025,11
+TXN00503,2025-06-02,Travel,Cab,Book Hub,386.54,EXPENSE,Net Banking,Sample transaction 503,386.54,2025-06,2025,6
+TXN00504,2025-08-23,Food,Restaurant,Metro Services,1958.41,EXPENSE,Credit Card,Sample transaction 504,1958.41,2025-08,2025,8
+TXN00505,2025-11-21,Food,Food Delivery,Metro Services,720.14,EXPENSE,Net Banking,Sample transaction 505,720.14,2025-11,2025,11
+TXN00506,2025-03-23,Shopping,Clothing,Book Hub,3582.95,EXPENSE,Cash,Sample transaction 506,3582.95,2025-03,2025,3
+TXN00507,2025-07-16,Food,Restaurant,Utility Provider,1840.11,EXPENSE,Net Banking,Sample transaction 507,1840.11,2025-07,2025,7
+TXN00508,2025-04-08,Food,Groceries,Utility Provider,1585.38,EXPENSE,Credit Card,Sample transaction 508,1585.38,2025-04,2025,4
+TXN00509,2025-03-08,Food,Cafe,Online Shop,459.2,EXPENSE,Credit Card,Sample transaction 509,459.2,2025-03,2025,3
+TXN00510,2025-08-22,Bills,Mobile,HealthPlus,3184.48,EXPENSE,Credit Card,Sample transaction 510,3184.48,2025-08,2025,8
+TXN00511,2025-04-07,Food,Food Delivery,Metro Services,96.86,EXPENSE,Debit Card,Sample transaction 511,96.86,2025-04,2025,4
+TXN00512,2025-01-12,Shopping,Electronics,Book Hub,5746.66,EXPENSE,Credit Card,Sample transaction 512,5746.66,2025-01,2025,1
+TXN00513,2025-10-01,Bills,Electricity,Book Hub,1869.16,REFUND,Cash,Sample transaction 513,-1869.16,2025-10,2025,10
+TXN00514,2025-07-14,Food,Cafe,Local Store,1212.27,EXPENSE,Credit Card,Sample transaction 514,1212.27,2025-07,2025,7
+TXN00515,2025-08-04,Bills,Mobile,QuickMart,3243.05,EXPENSE,Net Banking,Sample transaction 515,3243.05,2025-08,2025,8
+TXN00516,2025-11-13,Food,Groceries,Movie House,1972.66,EXPENSE,Debit Card,Sample transaction 516,1972.66,2025-11,2025,11
+TXN00517,2025-05-15,Health,Pharmacy,Metro Services,926.91,EXPENSE,UPI,Sample transaction 517,926.91,2025-05,2025,5
+TXN00518,2025-10-08,Shopping,Electronics,Local Store,3949.18,EXPENSE,UPI,Sample transaction 518,3949.18,2025-10,2025,10
+TXN00519,2025-02-26,Health,Fitness,Fuel Point,1260.55,EXPENSE,UPI,Sample transaction 519,1260.55,2025-02,2025,2
+TXN00520,2025-02-21,Education,Stationery,Online Shop,616.34,EXPENSE,Credit Card,Sample transaction 520,616.34,2025-02,2025,2
+TXN00521,2025-08-26,Food,Restaurant,Utility Provider,2191.64,EXPENSE,Credit Card,Sample transaction 521,2191.64,2025-08,2025,8
+TXN00522,2025-08-07,Entertainment,Movies,Local Store,2135.55,EXPENSE,Debit Card,Sample transaction 522,2135.55,2025-08,2025,8
+TXN00523,2025-12-06,Bills,Mobile,QuickMart,2138.4,EXPENSE,Credit Card,Sample transaction 523,2138.4,2025-12,2025,12
+TXN00524,2025-06-25,Food,Food Delivery,Book Hub,1030.61,EXPENSE,Cash,Sample transaction 524,1030.61,2025-06,2025,6
+TXN00525,2025-08-04,Bills,Internet,Metro Services,3223.91,EXPENSE,UPI,Sample transaction 525,3223.91,2025-08,2025,8
+TXN00526,2025-08-02,Education,Course,Metro Services,2015.55,EXPENSE,Net Banking,Sample transaction 526,2015.55,2025-08,2025,8
+TXN00527,2025-07-14,Entertainment,Movies,Metro Services,2163.31,EXPENSE,Cash,Sample transaction 527,2163.31,2025-07,2025,7
+TXN00528,2025-09-07,Food,Food Delivery,Utility Provider,1129.69,EXPENSE,UPI,Sample transaction 528,1129.69,2025-09,2025,9
+TXN00529,2025-12-27,Health,Fitness,Movie House,1930.45,EXPENSE,Debit Card,Sample transaction 529,1930.45,2025-12,2025,12
+TXN00530,2025-12-09,Health,Fitness,QuickMart,1331.6,EXPENSE,Cash,Sample transaction 530,1331.6,2025-12,2025,12
+TXN00531,2025-12-05,Bills,Water,Fuel Point,3140.44,EXPENSE,Net Banking,Sample transaction 531,3140.44,2025-12,2025,12
+TXN00532,2025-01-28,Food,Restaurant,HealthPlus,1288.64,EXPENSE,Debit Card,Sample transaction 532,1288.64,2025-01,2025,1
+TXN00533,2025-02-08,Entertainment,Events,Local Store,640.18,EXPENSE,Net Banking,Sample transaction 533,640.18,2025-02,2025,2
+TXN00534,2025-04-25,Shopping,Personal Care,Movie House,2033.0,EXPENSE,Cash,Sample transaction 534,2033.0,2025-04,2025,4
+TXN00535,2025-02-15,Health,Clinic,Local Store,824.35,EXPENSE,UPI,Sample transaction 535,824.35,2025-02,2025,2
+TXN00536,2025-07-26,Travel,Train,Movie House,1395.29,EXPENSE,Net Banking,Sample transaction 536,1395.29,2025-07,2025,7
+TXN00537,2025-11-23,Travel,Train,HealthPlus,1427.71,EXPENSE,Credit Card,Sample transaction 537,1427.71,2025-11,2025,11
+TXN00538,2025-07-06,Health,Pharmacy,Movie House,2118.58,EXPENSE,Net Banking,Sample transaction 538,2118.58,2025-07,2025,7
+TXN00539,2025-08-31,Bills,Mobile,City Cafe,778.9,EXPENSE,UPI,Sample transaction 539,778.9,2025-08,2025,8
+TXN00540,2025-06-24,Travel,Metro,QuickMart,1391.84,EXPENSE,UPI,Sample transaction 540,1391.84,2025-06,2025,6
+TXN00541,2025-03-26,Shopping,Personal Care,Book Hub,4964.64,EXPENSE,Debit Card,Sample transaction 541,4964.64,2025-03,2025,3
+TXN00542,2025-08-23,Health,Pharmacy,Book Hub,1806.13,EXPENSE,UPI,Sample transaction 542,1806.13,2025-08,2025,8
+TXN00543,2025-11-21,Health,Fitness,HealthPlus,351.89,EXPENSE,Net Banking,Sample transaction 543,351.89,2025-11,2025,11
+TXN00544,2025-09-16,Food,Food Delivery,Fuel Point,60.63,EXPENSE,Cash,Sample transaction 544,60.63,2025-09,2025,9
+TXN00545,2025-10-27,Shopping,Electronics,QuickMart,1554.47,EXPENSE,Cash,Sample transaction 545,1554.47,2025-10,2025,10
+TXN00546,2025-12-03,Bills,Mobile,City Cafe,1915.58,EXPENSE,Credit Card,Sample transaction 546,1915.58,2025-12,2025,12
+TXN00547,2025-07-23,Others,Miscellaneous,Book Hub,1159.47,EXPENSE,Net Banking,Sample transaction 547,1159.47,2025-07,2025,7
+TXN00548,2025-12-25,Health,Fitness,Utility Provider,782.34,EXPENSE,Net Banking,Sample transaction 548,782.34,2025-12,2025,12
+TXN00549,2025-11-20,Food,Restaurant,Utility Provider,1579.21,EXPENSE,Debit Card,Sample transaction 549,1579.21,2025-11,2025,11
+TXN00550,2025-12-30,Bills,Internet,QuickMart,3216.11,EXPENSE,Credit Card,Sample transaction 550,3216.11,2025-12,2025,12
+TXN00551,2025-10-15,Shopping,Personal Care,Book Hub,7172.15,EXPENSE,UPI,Sample transaction 551,7172.15,2025-10,2025,10
+TXN00552,2025-09-25,Food,Food Delivery,City Cafe,406.05,EXPENSE,Credit Card,Sample transaction 552,406.05,2025-09,2025,9
+TXN00553,2025-03-24,Others,Repairs,Online Shop,663.87,EXPENSE,Debit Card,Sample transaction 553,663.87,2025-03,2025,3
+TXN00554,2025-10-05,Food,Food Delivery,Fuel Point,301.08,EXPENSE,Debit Card,Sample transaction 554,301.08,2025-10,2025,10
+TXN00555,2025-11-28,Shopping,Electronics,Local Store,6415.3,EXPENSE,Cash,Sample transaction 555,6415.3,2025-11,2025,11
+TXN00556,2025-07-18,Travel,Metro,Online Shop,2416.29,EXPENSE,Debit Card,Sample transaction 556,2416.29,2025-07,2025,7
+TXN00557,2025-11-14,Health,Clinic,Utility Provider,2083.46,EXPENSE,Net Banking,Sample transaction 557,2083.46,2025-11,2025,11
+TXN00558,2025-10-07,Entertainment,Games,Online Shop,1951.56,EXPENSE,Cash,Sample transaction 558,1951.56,2025-10,2025,10
+TXN00559,2025-04-01,Others,Gifts,Fuel Point,508.09,EXPENSE,UPI,Sample transaction 559,508.09,2025-04,2025,4
+TXN00560,2025-07-13,Food,Cafe,Movie House,1413.67,EXPENSE,Credit Card,Sample transaction 560,1413.67,2025-07,2025,7
+TXN00561,2025-01-03,Travel,Cab,Movie House,147.85,EXPENSE,UPI,Sample transaction 561,147.85,2025-01,2025,1
+TXN00562,2025-11-17,Bills,Mobile,Utility Provider,2705.24,EXPENSE,Net Banking,Sample transaction 562,2705.24,2025-11,2025,11
+TXN00563,2025-04-23,Others,Repairs,Book Hub,217.03,EXPENSE,Net Banking,Sample transaction 563,217.03,2025-04,2025,4
+TXN00564,2025-10-02,Travel,Metro,Utility Provider,591.94,EXPENSE,Credit Card,Sample transaction 564,591.94,2025-10,2025,10
+TXN00565,2025-07-04,Travel,Train,Local Store,1349.72,EXPENSE,UPI,Sample transaction 565,1349.72,2025-07,2025,7
+TXN00566,2025-12-09,Travel,Cab,Movie House,2266.02,EXPENSE,Debit Card,Sample transaction 566,2266.02,2025-12,2025,12
+TXN00567,2025-01-21,Bills,Mobile,Online Shop,3644.07,EXPENSE,Net Banking,Sample transaction 567,3644.07,2025-01,2025,1
+TXN00568,2025-05-25,Food,Cafe,HealthPlus,1310.06,EXPENSE,UPI,Sample transaction 568,1310.06,2025-05,2025,5
+TXN00569,2025-06-01,Education,Books,QuickMart,834.77,EXPENSE,Debit Card,Sample transaction 569,834.77,2025-06,2025,6
+TXN00570,2025-10-03,Shopping,Clothing,Book Hub,5110.21,EXPENSE,UPI,Sample transaction 570,5110.21,2025-10,2025,10
+TXN00571,2025-04-16,Shopping,Personal Care,Metro Services,7530.06,EXPENSE,UPI,Sample transaction 571,7530.06,2025-04,2025,4
+TXN00572,2025-08-24,Bills,Electricity,Fuel Point,527.93,EXPENSE,UPI,Sample transaction 572,527.93,2025-08,2025,8
+TXN00573,2025-10-22,Health,Clinic,Book Hub,1048.7,EXPENSE,Cash,Sample transaction 573,1048.7,2025-10,2025,10
+TXN00574,2025-06-11,Food,Groceries,Movie House,1360.34,EXPENSE,UPI,Sample transaction 574,1360.34,2025-06,2025,6
+TXN00575,2025-10-27,Food,Groceries,Online Shop,926.37,EXPENSE,Credit Card,Sample transaction 575,926.37,2025-10,2025,10
+TXN00576,2025-11-07,Food,Food Delivery,Local Store,984.46,EXPENSE,Cash,Sample transaction 576,984.46,2025-11,2025,11
+TXN00577,2025-03-22,Shopping,Electronics,Online Shop,6414.81,EXPENSE,Debit Card,Sample transaction 577,6414.81,2025-03,2025,3
+TXN00578,2025-06-02,Bills,Mobile,Metro Services,346.83,EXPENSE,UPI,Sample transaction 578,346.83,2025-06,2025,6
+TXN00579,2025-01-22,Food,Food Delivery,Online Shop,1366.02,EXPENSE,Debit Card,Sample transaction 579,1366.02,2025-01,2025,1
+TXN00580,2025-06-26,Food,Restaurant,Online Shop,444.34,EXPENSE,Debit Card,Sample transaction 580,444.34,2025-06,2025,6
+TXN00581,2025-02-28,Food,Groceries,Fuel Point,2135.9,EXPENSE,Cash,Sample transaction 581,2135.9,2025-02,2025,2
+TXN00582,2025-11-27,Shopping,Household,Movie House,2155.36,EXPENSE,Cash,Sample transaction 582,2155.36,2025-11,2025,11
+TXN00583,2025-06-19,Travel,Cab,City Cafe,295.11,EXPENSE,Credit Card,Sample transaction 583,295.11,2025-06,2025,6
+TXN00584,2025-09-06,Shopping,Household,Utility Provider,1388.68,EXPENSE,Cash,Sample transaction 584,1388.68,2025-09,2025,9
+TXN00585,2025-03-28,Food,Restaurant,Book Hub,1974.87,EXPENSE,Credit Card,Sample transaction 585,1974.87,2025-03,2025,3
+TXN00586,2025-07-04,Food,Cafe,Utility Provider,2200.82,EXPENSE,Credit Card,Sample transaction 586,2200.82,2025-07,2025,7
+TXN00587,2025-09-07,Shopping,Electronics,Metro Services,839.39,EXPENSE,Net Banking,Sample transaction 587,839.39,2025-09,2025,9
+TXN00588,2025-04-11,Food,Groceries,Fuel Point,1832.19,EXPENSE,UPI,Sample transaction 588,1832.19,2025-04,2025,4
+TXN00589,2025-10-25,Shopping,Electronics,Fuel Point,4502.43,EXPENSE,Cash,Sample transaction 589,4502.43,2025-10,2025,10
+TXN00590,2025-12-01,Entertainment,Events,Movie House,1011.62,EXPENSE,Credit Card,Sample transaction 590,1011.62,2025-12,2025,12
+TXN00591,2025-03-10,Shopping,Clothing,Movie House,4116.9,EXPENSE,Debit Card,Sample transaction 591,4116.9,2025-03,2025,3
+TXN00592,2025-09-21,Food,Restaurant,Metro Services,488.91,EXPENSE,Cash,Sample transaction 592,488.91,2025-09,2025,9
+TXN00593,2025-07-03,Food,Food Delivery,City Cafe,617.79,EXPENSE,UPI,Sample transaction 593,617.79,2025-07,2025,7
+TXN00594,2025-12-09,Food,Cafe,Local Store,1000.83,EXPENSE,UPI,Sample transaction 594,1000.83,2025-12,2025,12
+TXN00595,2025-11-29,Travel,Train,Online Shop,1602.24,EXPENSE,Net Banking,Sample transaction 595,1602.24,2025-11,2025,11
+TXN00596,2025-10-06,Shopping,Personal Care,QuickMart,3049.31,EXPENSE,Net Banking,Sample transaction 596,3049.31,2025-10,2025,10
+TXN00597,2025-05-09,Travel,Cab,Utility Provider,1315.11,EXPENSE,Cash,Sample transaction 597,1315.11,2025-05,2025,5
+TXN00598,2025-09-04,Health,Pharmacy,Metro Services,1279.5,EXPENSE,Debit Card,Sample transaction 598,1279.5,2025-09,2025,9
+TXN00599,2025-02-09,Shopping,Household,QuickMart,1657.86,EXPENSE,Debit Card,Sample transaction 599,1657.86,2025-02,2025,2
+TXN00600,2025-08-01,Entertainment,Movies,City Cafe,1229.72,EXPENSE,Net Banking,Sample transaction 600,1229.72,2025-08,2025,8
+TXN00601,2025-03-24,Bills,Water,Metro Services,481.21,EXPENSE,Debit Card,Sample transaction 601,481.21,2025-03,2025,3
+TXN00602,2025-11-19,Shopping,Electronics,Book Hub,2214.43,EXPENSE,Net Banking,Sample transaction 602,2214.43,2025-11,2025,11
+TXN00603,2025-10-16,Bills,Mobile,HealthPlus,1209.69,EXPENSE,Cash,Sample transaction 603,1209.69,2025-10,2025,10
+TXN00604,2025-03-29,Food,Food Delivery,Metro Services,1522.05,EXPENSE,Net Banking,Sample transaction 604,1522.05,2025-03,2025,3
+TXN00605,2025-12-04,Shopping,Electronics,Movie House,2872.84,EXPENSE,UPI,Sample transaction 605,2872.84,2025-12,2025,12
+TXN00606,2025-04-28,Travel,Cab,Fuel Point,316.0,EXPENSE,Cash,Sample transaction 606,316.0,2025-04,2025,4
+TXN00607,2025-03-18,Bills,Internet,Fuel Point,2881.94,EXPENSE,Net Banking,Sample transaction 607,2881.94,2025-03,2025,3
+TXN00608,2025-03-02,Food,Restaurant,Local Store,2259.86,EXPENSE,Cash,Sample transaction 608,2259.86,2025-03,2025,3
+TXN00609,2025-09-25,Travel,Fuel,HealthPlus,1759.22,EXPENSE,Cash,Sample transaction 609,1759.22,2025-09,2025,9
+TXN00610,2025-06-29,Shopping,Clothing,QuickMart,2185.24,EXPENSE,Credit Card,Sample transaction 610,2185.24,2025-06,2025,6
+TXN00611,2025-11-03,Health,Clinic,Local Store,440.45,REFUND,Net Banking,Sample transaction 611,-440.45,2025-11,2025,11
+TXN00612,2025-09-25,Food,Groceries,Utility Provider,968.82,EXPENSE,Cash,Sample transaction 612,968.82,2025-09,2025,9
+TXN00613,2025-07-05,Food,Food Delivery,Fuel Point,1646.36,EXPENSE,Cash,Sample transaction 613,1646.36,2025-07,2025,7
+TXN00614,2025-10-17,Travel,Metro,City Cafe,2479.91,EXPENSE,Cash,Sample transaction 614,2479.91,2025-10,2025,10
+TXN00615,2025-10-10,Entertainment,Subscriptions,HealthPlus,487.86,EXPENSE,Credit Card,Sample transaction 615,487.86,2025-10,2025,10
+TXN00616,2025-06-07,Shopping,Personal Care,City Cafe,6868.99,EXPENSE,Cash,Sample transaction 616,6868.99,2025-06,2025,6
+TXN00617,2025-12-25,Education,Books,Utility Provider,575.42,EXPENSE,Net Banking,Sample transaction 617,575.42,2025-12,2025,12
+TXN00618,2025-11-11,Bills,Electricity,Metro Services,1108.05,REFUND,Cash,Sample transaction 618,-1108.05,2025-11,2025,11
+TXN00619,2025-11-04,Travel,Fuel,Movie House,694.58,EXPENSE,UPI,Sample transaction 619,694.58,2025-11,2025,11
+TXN00620,2025-07-16,Education,Course,Movie House,1554.22,EXPENSE,UPI,Sample transaction 620,1554.22,2025-07,2025,7
+TXN00621,2025-03-31,Bills,Water,Fuel Point,3872.38,EXPENSE,Credit Card,Sample transaction 621,3872.38,2025-03,2025,3
+TXN00622,2025-04-10,Food,Restaurant,Utility Provider,1557.22,EXPENSE,Debit Card,Sample transaction 622,1557.22,2025-04,2025,4
+TXN00623,2025-12-02,Food,Restaurant,Book Hub,262.76,EXPENSE,Credit Card,Sample transaction 623,262.76,2025-12,2025,12
+TXN00624,2025-12-09,Travel,Train,QuickMart,336.45,REFUND,Net Banking,Sample transaction 624,-336.45,2025-12,2025,12
+TXN00625,2025-05-26,Bills,Mobile,City Cafe,3725.16,EXPENSE,Cash,Sample transaction 625,3725.16,2025-05,2025,5
+TXN00626,2025-07-26,Shopping,Household,Fuel Point,4148.66,EXPENSE,Credit Card,Sample transaction 626,4148.66,2025-07,2025,7
+TXN00627,2025-06-24,Education,Stationery,Movie House,2393.94,EXPENSE,Credit Card,Sample transaction 627,2393.94,2025-06,2025,6
+TXN00628,2025-12-22,Shopping,Personal Care,HealthPlus,6205.74,EXPENSE,Cash,Sample transaction 628,6205.74,2025-12,2025,12
+TXN00629,2025-10-28,Health,Clinic,City Cafe,334.86,EXPENSE,Debit Card,Sample transaction 629,334.86,2025-10,2025,10
+TXN00630,2025-06-11,Travel,Metro,City Cafe,919.9,REFUND,Credit Card,Sample transaction 630,-919.9,2025-06,2025,6
+TXN00631,2025-02-17,Travel,Metro,HealthPlus,236.27,EXPENSE,Credit Card,Sample transaction 631,236.27,2025-02,2025,2
+TXN00632,2025-07-01,Food,Cafe,City Cafe,497.82,EXPENSE,Cash,Sample transaction 632,497.82,2025-07,2025,7
+TXN00633,2025-04-13,Food,Restaurant,City Cafe,2188.22,EXPENSE,Debit Card,Sample transaction 633,2188.22,2025-04,2025,4
+TXN00634,2025-11-13,Travel,Fuel,HealthPlus,343.7,EXPENSE,Net Banking,Sample transaction 634,343.7,2025-11,2025,11
+TXN00635,2025-01-04,Entertainment,Movies,Utility Provider,2127.63,EXPENSE,Cash,Sample transaction 635,2127.63,2025-01,2025,1
+TXN00636,2025-10-22,Health,Clinic,Fuel Point,498.04,EXPENSE,Credit Card,Sample transaction 636,498.04,2025-10,2025,10
+TXN00637,2025-07-23,Food,Restaurant,HealthPlus,182.66,EXPENSE,Net Banking,Sample transaction 637,182.66,2025-07,2025,7
+TXN00638,2025-01-17,Shopping,Personal Care,QuickMart,6252.05,EXPENSE,Net Banking,Sample transaction 638,6252.05,2025-01,2025,1
+TXN00639,2025-08-24,Travel,Fuel,Movie House,78.96,EXPENSE,UPI,Sample transaction 639,78.96,2025-08,2025,8
+TXN00640,2025-06-16,Travel,Metro,Online Shop,508.52,EXPENSE,Cash,Sample transaction 640,508.52,2025-06,2025,6
+TXN00641,2025-11-10,Travel,Cab,Utility Provider,1271.99,EXPENSE,Credit Card,Sample transaction 641,1271.99,2025-11,2025,11
+TXN00642,2025-07-25,Travel,Cab,City Cafe,1449.95,EXPENSE,UPI,Sample transaction 642,1449.95,2025-07,2025,7
+TXN00643,2025-05-19,Entertainment,Subscriptions,Metro Services,2147.96,EXPENSE,Cash,Sample transaction 643,2147.96,2025-05,2025,5
+TXN00644,2025-01-05,Food,Food Delivery,Fuel Point,379.46,EXPENSE,Net Banking,Sample transaction 644,379.46,2025-01,2025,1
+TXN00645,2025-06-11,Entertainment,Events,Local Store,664.89,EXPENSE,Cash,Sample transaction 645,664.89,2025-06,2025,6
+TXN00646,2025-02-20,Bills,Electricity,QuickMart,1368.02,EXPENSE,Cash,Sample transaction 646,1368.02,2025-02,2025,2
+TXN00647,2025-06-21,Food,Cafe,Online Shop,1422.86,EXPENSE,Credit Card,Sample transaction 647,1422.86,2025-06,2025,6
+TXN00648,2025-01-11,Travel,Metro,City Cafe,2175.05,EXPENSE,Net Banking,Sample transaction 648,2175.05,2025-01,2025,1
+TXN00649,2025-10-22,Bills,Internet,Fuel Point,1495.36,EXPENSE,Cash,Sample transaction 649,1495.36,2025-10,2025,10
+TXN00650,2025-08-17,Health,Clinic,Metro Services,1553.48,EXPENSE,Debit Card,Sample transaction 650,1553.48,2025-08,2025,8
+TXN00651,2025-11-24,Entertainment,Events,Book Hub,1083.45,EXPENSE,UPI,Sample transaction 651,1083.45,2025-11,2025,11
+TXN00652,2025-02-10,Food,Restaurant,Online Shop,818.03,EXPENSE,Net Banking,Sample transaction 652,818.03,2025-02,2025,2
+TXN00653,2025-11-27,Travel,Bus,Movie House,1963.39,EXPENSE,Net Banking,Sample transaction 653,1963.39,2025-11,2025,11
+TXN00654,2025-08-19,Travel,Cab,City Cafe,2142.82,EXPENSE,Credit Card,Sample transaction 654,2142.82,2025-08,2025,8
+TXN00655,2025-12-25,Entertainment,Games,QuickMart,458.93,EXPENSE,Cash,Sample transaction 655,458.93,2025-12,2025,12
+TXN00656,2025-10-08,Food,Food Delivery,QuickMart,1333.76,EXPENSE,Credit Card,Sample transaction 656,1333.76,2025-10,2025,10
+TXN00657,2025-11-13,Food,Food Delivery,Online Shop,807.96,EXPENSE,Cash,Sample transaction 657,807.96,2025-11,2025,11
+TXN00658,2025-11-17,Food,Restaurant,Utility Provider,120.0,EXPENSE,Cash,Sample transaction 658,120.0,2025-11,2025,11
+TXN00659,2025-08-28,Others,Repairs,Metro Services,2340.4,EXPENSE,Net Banking,Sample transaction 659,2340.4,2025-08,2025,8
+TXN00660,2025-04-01,Shopping,Personal Care,Fuel Point,5159.64,EXPENSE,Net Banking,Sample transaction 660,5159.64,2025-04,2025,4
+TXN00661,2025-06-08,Education,Course,HealthPlus,1372.19,EXPENSE,Credit Card,Sample transaction 661,1372.19,2025-06,2025,6
+TXN00662,2025-07-07,Travel,Cab,Metro Services,547.07,REFUND,Credit Card,Sample transaction 662,-547.07,2025-07,2025,7
+TXN00663,2025-05-27,Shopping,Clothing,Online Shop,4037.07,EXPENSE,UPI,Sample transaction 663,4037.07,2025-05,2025,5
+TXN00664,2025-08-09,Entertainment,Games,City Cafe,2002.08,EXPENSE,Cash,Sample transaction 664,2002.08,2025-08,2025,8
+TXN00665,2025-10-15,Travel,Cab,Book Hub,450.01,EXPENSE,Cash,Sample transaction 665,450.01,2025-10,2025,10
+TXN00666,2025-04-23,Food,Food Delivery,Movie House,1582.04,EXPENSE,Credit Card,Sample transaction 666,1582.04,2025-04,2025,4
+TXN00667,2025-05-26,Bills,Mobile,Online Shop,3884.62,EXPENSE,UPI,Sample transaction 667,3884.62,2025-05,2025,5
+TXN00668,2025-11-23,Shopping,Personal Care,Local Store,5057.48,EXPENSE,Debit Card,Sample transaction 668,5057.48,2025-11,2025,11
+TXN00669,2025-01-26,Others,Gifts,Online Shop,505.55,EXPENSE,Debit Card,Sample transaction 669,505.55,2025-01,2025,1
+TXN00670,2025-08-13,Bills,Internet,Book Hub,361.84,EXPENSE,Credit Card,Sample transaction 670,361.84,2025-08,2025,8
+TXN00671,2025-09-13,Others,Miscellaneous,Metro Services,436.09,REFUND,UPI,Sample transaction 671,-436.09,2025-09,2025,9
+TXN00672,2025-05-17,Entertainment,Movies,Online Shop,1380.82,EXPENSE,Cash,Sample transaction 672,1380.82,2025-05,2025,5
+TXN00673,2025-01-07,Food,Restaurant,City Cafe,992.75,EXPENSE,UPI,Sample transaction 673,992.75,2025-01,2025,1
+TXN00674,2025-04-12,Shopping,Clothing,Online Shop,7860.5,EXPENSE,Credit Card,Sample transaction 674,7860.5,2025-04,2025,4
+TXN00675,2025-03-23,Bills,Electricity,HealthPlus,2608.24,EXPENSE,Credit Card,Sample transaction 675,2608.24,2025-03,2025,3
+TXN00676,2025-04-12,Travel,Fuel,QuickMart,2165.96,EXPENSE,Debit Card,Sample transaction 676,2165.96,2025-04,2025,4
+TXN00677,2025-11-21,Travel,Fuel,QuickMart,460.03,EXPENSE,Cash,Sample transaction 677,460.03,2025-11,2025,11
+TXN00678,2025-05-05,Food,Groceries,Movie House,1473.64,EXPENSE,Debit Card,Sample transaction 678,1473.64,2025-05,2025,5
+TXN00679,2025-07-10,Entertainment,Games,Movie House,436.36,EXPENSE,Credit Card,Sample transaction 679,436.36,2025-07,2025,7
+TXN00680,2025-11-17,Food,Cafe,QuickMart,1629.21,EXPENSE,Debit Card,Sample transaction 680,1629.21,2025-11,2025,11
+TXN00681,2025-09-07,Food,Cafe,City Cafe,2023.54,EXPENSE,UPI,Sample transaction 681,2023.54,2025-09,2025,9
+TXN00682,2025-12-19,Travel,Cab,HealthPlus,664.21,EXPENSE,Net Banking,Sample transaction 682,664.21,2025-12,2025,12
+TXN00683,2025-05-31,Shopping,Personal Care,HealthPlus,1655.69,EXPENSE,Credit Card,Sample transaction 683,1655.69,2025-05,2025,5
+TXN00684,2025-11-03,Education,Stationery,HealthPlus,442.84,EXPENSE,Credit Card,Sample transaction 684,442.84,2025-11,2025,11
+TXN00685,2025-05-15,Shopping,Personal Care,Metro Services,5176.6,EXPENSE,UPI,Sample transaction 685,5176.6,2025-05,2025,5
+TXN00686,2025-11-14,Health,Fitness,Fuel Point,635.03,EXPENSE,Cash,Sample transaction 686,635.03,2025-11,2025,11
+TXN00687,2025-04-08,Shopping,Personal Care,Book Hub,1402.23,EXPENSE,Credit Card,Sample transaction 687,1402.23,2025-04,2025,4
+TXN00688,2025-02-26,Food,Groceries,Metro Services,157.25,EXPENSE,UPI,Sample transaction 688,157.25,2025-02,2025,2
+TXN00689,2025-04-14,Food,Restaurant,Book Hub,291.95,EXPENSE,Cash,Sample transaction 689,291.95,2025-04,2025,4
+TXN00690,2025-09-27,Bills,Mobile,Local Store,1227.04,EXPENSE,Debit Card,Sample transaction 690,1227.04,2025-09,2025,9
+TXN00691,2025-12-02,Shopping,Clothing,Book Hub,5183.55,EXPENSE,Credit Card,Sample transaction 691,5183.55,2025-12,2025,12
+TXN00692,2025-12-29,Food,Cafe,Online Shop,1346.1,EXPENSE,UPI,Sample transaction 692,1346.1,2025-12,2025,12
+TXN00693,2025-04-21,Others,Gifts,Book Hub,298.0,EXPENSE,Debit Card,Sample transaction 693,298.0,2025-04,2025,4
+TXN00694,2025-04-09,Shopping,Electronics,Fuel Point,7590.53,EXPENSE,Cash,Sample transaction 694,7590.53,2025-04,2025,4
+TXN00695,2025-02-24,Entertainment,Events,Book Hub,1702.51,EXPENSE,UPI,Sample transaction 695,1702.51,2025-02,2025,2
+TXN00696,2025-03-27,Entertainment,Subscriptions,Fuel Point,1286.5,EXPENSE,Net Banking,Sample transaction 696,1286.5,2025-03,2025,3
+TXN00697,2025-08-15,Education,Course,Utility Provider,1397.7,EXPENSE,Cash,Sample transaction 697,1397.7,2025-08,2025,8
+TXN00698,2025-11-21,Travel,Metro,City Cafe,1540.61,EXPENSE,Cash,Sample transaction 698,1540.61,2025-11,2025,11
+TXN00699,2025-10-09,Education,Course,Book Hub,932.02,EXPENSE,UPI,Sample transaction 699,932.02,2025-10,2025,10
+TXN00700,2025-01-18,Others,Repairs,Online Shop,89.94,EXPENSE,UPI,Sample transaction 700,89.94,2025-01,2025,1
+TXN00701,2025-06-03,Others,Gifts,Online Shop,1487.89,REFUND,Net Banking,Sample transaction 701,-1487.89,2025-06,2025,6
+TXN00702,2025-09-19,Shopping,Electronics,Online Shop,3790.88,EXPENSE,Credit Card,Sample transaction 702,3790.88,2025-09,2025,9
+TXN00703,2025-10-26,Food,Cafe,Book Hub,2037.13,EXPENSE,Net Banking,Sample transaction 703,2037.13,2025-10,2025,10
+TXN00704,2025-04-22,Entertainment,Events,Movie House,1992.62,EXPENSE,UPI,Sample transaction 704,1992.62,2025-04,2025,4
+TXN00705,2025-11-01,Bills,Electricity,Local Store,2720.39,EXPENSE,Credit Card,Sample transaction 705,2720.39,2025-11,2025,11
+TXN00706,2025-06-28,Health,Clinic,City Cafe,1070.48,EXPENSE,Net Banking,Sample transaction 706,1070.48,2025-06,2025,6
+TXN00707,2025-01-06,Bills,Water,Movie House,2502.41,EXPENSE,Debit Card,Sample transaction 707,2502.41,2025-01,2025,1
+TXN00708,2025-06-17,Shopping,Electronics,HealthPlus,5454.35,EXPENSE,Net Banking,Sample transaction 708,5454.35,2025-06,2025,6
+TXN00709,2025-10-22,Shopping,Electronics,Utility Provider,6333.67,EXPENSE,UPI,Sample transaction 709,6333.67,2025-10,2025,10
+TXN00710,2025-09-01,Shopping,Clothing,Book Hub,2247.95,EXPENSE,Debit Card,Sample transaction 710,2247.95,2025-09,2025,9
+TXN00711,2025-03-11,Shopping,Electronics,Movie House,5287.54,EXPENSE,Net Banking,Sample transaction 711,5287.54,2025-03,2025,3
+TXN00712,2025-05-07,Food,Cafe,Movie House,1953.09,EXPENSE,UPI,Sample transaction 712,1953.09,2025-05,2025,5
+TXN00713,2025-02-27,Bills,Water,Local Store,1100.06,EXPENSE,Credit Card,Sample transaction 713,1100.06,2025-02,2025,2
+TXN00714,2025-03-28,Others,Repairs,Movie House,2062.88,EXPENSE,Debit Card,Sample transaction 714,2062.88,2025-03,2025,3
+TXN00715,2025-08-14,Food,Restaurant,QuickMart,539.23,EXPENSE,UPI,Sample transaction 715,539.23,2025-08,2025,8
+TXN00716,2025-01-28,Food,Restaurant,Local Store,2178.44,EXPENSE,Credit Card,Sample transaction 716,2178.44,2025-01,2025,1
+TXN00717,2025-12-22,Entertainment,Events,Fuel Point,375.08,REFUND,Debit Card,Sample transaction 717,-375.08,2025-12,2025,12
+TXN00718,2025-04-15,Shopping,Household,Local Store,5059.73,EXPENSE,Cash,Sample transaction 718,5059.73,2025-04,2025,4
+TXN00719,2025-10-26,Education,Stationery,Online Shop,156.53,EXPENSE,Debit Card,Sample transaction 719,156.53,2025-10,2025,10
+TXN00720,2025-12-23,Bills,Electricity,Online Shop,4269.74,EXPENSE,Credit Card,Sample transaction 720,4269.74,2025-12,2025,12
+TXN00721,2025-02-25,Food,Food Delivery,QuickMart,616.36,EXPENSE,Credit Card,Sample transaction 721,616.36,2025-02,2025,2
+TXN00722,2025-09-06,Health,Fitness,HealthPlus,265.65,EXPENSE,Net Banking,Sample transaction 722,265.65,2025-09,2025,9
+TXN00723,2025-12-31,Food,Restaurant,HealthPlus,2309.56,EXPENSE,Cash,Sample transaction 723,2309.56,2025-12,2025,12
+TXN00724,2025-03-22,Food,Cafe,Fuel Point,920.68,EXPENSE,Credit Card,Sample transaction 724,920.68,2025-03,2025,3
+TXN00725,2025-02-01,Bills,Water,Online Shop,1983.91,REFUND,Debit Card,Sample transaction 725,-1983.91,2025-02,2025,2
+TXN00726,2025-03-19,Travel,Bus,Book Hub,1659.48,EXPENSE,Net Banking,Sample transaction 726,1659.48,2025-03,2025,3
+TXN00727,2025-12-14,Bills,Internet,Online Shop,2706.17,EXPENSE,Net Banking,Sample transaction 727,2706.17,2025-12,2025,12
+TXN00728,2025-06-18,Shopping,Electronics,City Cafe,1280.9,EXPENSE,Debit Card,Sample transaction 728,1280.9,2025-06,2025,6
+TXN00729,2025-06-08,Bills,Internet,Movie House,4117.81,EXPENSE,Debit Card,Sample transaction 729,4117.81,2025-06,2025,6
+TXN00730,2025-06-12,Food,Groceries,Metro Services,501.13,EXPENSE,UPI,Sample transaction 730,501.13,2025-06,2025,6
+TXN00731,2025-06-13,Health,Clinic,Online Shop,2404.93,EXPENSE,Debit Card,Sample transaction 731,2404.93,2025-06,2025,6
+TXN00732,2025-04-07,Food,Restaurant,Movie House,114.19,EXPENSE,Credit Card,Sample transaction 732,114.19,2025-04,2025,4
+TXN00733,2025-11-07,Shopping,Electronics,HealthPlus,495.65,REFUND,Debit Card,Sample transaction 733,-495.65,2025-11,2025,11
+TXN00734,2025-09-15,Health,Clinic,Book Hub,1794.45,EXPENSE,Cash,Sample transaction 734,1794.45,2025-09,2025,9
+TXN00735,2025-08-31,Food,Restaurant,Local Store,604.37,EXPENSE,Credit Card,Sample transaction 735,604.37,2025-08,2025,8
+TXN00736,2025-07-31,Food,Restaurant,HealthPlus,1906.55,EXPENSE,Net Banking,Sample transaction 736,1906.55,2025-07,2025,7
+TXN00737,2025-09-08,Bills,Water,Movie House,2095.73,EXPENSE,Cash,Sample transaction 737,2095.73,2025-09,2025,9
+TXN00738,2025-06-10,Travel,Train,Local Store,1504.82,EXPENSE,Net Banking,Sample transaction 738,1504.82,2025-06,2025,6
+TXN00739,2025-02-25,Shopping,Clothing,Local Store,2116.63,EXPENSE,Net Banking,Sample transaction 739,2116.63,2025-02,2025,2
+TXN00740,2025-07-18,Shopping,Clothing,Online Shop,3628.52,EXPENSE,Cash,Sample transaction 740,3628.52,2025-07,2025,7
+TXN00741,2025-03-27,Travel,Train,Metro Services,2301.63,EXPENSE,Cash,Sample transaction 741,2301.63,2025-03,2025,3
+TXN00742,2025-11-27,Shopping,Clothing,Fuel Point,4766.49,EXPENSE,Debit Card,Sample transaction 742,4766.49,2025-11,2025,11
+TXN00743,2025-07-21,Travel,Bus,City Cafe,111.03,EXPENSE,Cash,Sample transaction 743,111.03,2025-07,2025,7
+TXN00744,2025-02-16,Food,Restaurant,QuickMart,1810.02,EXPENSE,Cash,Sample transaction 744,1810.02,2025-02,2025,2
+TXN00745,2025-11-21,Travel,Train,Fuel Point,1782.83,EXPENSE,Net Banking,Sample transaction 745,1782.83,2025-11,2025,11
+TXN00746,2025-03-23,Travel,Bus,Utility Provider,157.57,EXPENSE,Net Banking,Sample transaction 746,157.57,2025-03,2025,3
+TXN00747,2025-12-04,Health,Pharmacy,Local Store,2178.61,EXPENSE,Cash,Sample transaction 747,2178.61,2025-12,2025,12
+TXN00748,2025-06-07,Travel,Bus,Metro Services,757.51,EXPENSE,Debit Card,Sample transaction 748,757.51,2025-06,2025,6
+TXN00749,2025-01-02,Bills,Mobile,Local Store,2390.04,EXPENSE,Net Banking,Sample transaction 749,2390.04,2025-01,2025,1
+TXN00750,2025-09-10,Food,Food Delivery,Movie House,1161.66,EXPENSE,Net Banking,Sample transaction 750,1161.66,2025-09,2025,9
+TXN00751,2025-01-04,Food,Cafe,City Cafe,1568.43,EXPENSE,UPI,Sample transaction 751,1568.43,2025-01,2025,1
+TXN00752,2025-04-05,Food,Cafe,Movie House,139.97,EXPENSE,Net Banking,Sample transaction 752,139.97,2025-04,2025,4
+TXN00753,2025-06-02,Travel,Fuel,Metro Services,170.13,EXPENSE,Debit Card,Sample transaction 753,170.13,2025-06,2025,6
+TXN00754,2025-12-11,Travel,Train,HealthPlus,1452.09,EXPENSE,Net Banking,Sample transaction 754,1452.09,2025-12,2025,12
+TXN00755,2025-07-04,Education,Books,Book Hub,1932.85,EXPENSE,UPI,Sample transaction 755,1932.85,2025-07,2025,7
+TXN00756,2025-08-07,Health,Pharmacy,Online Shop,767.44,EXPENSE,Credit Card,Sample transaction 756,767.44,2025-08,2025,8
+TXN00757,2025-09-27,Travel,Cab,QuickMart,1754.78,EXPENSE,Net Banking,Sample transaction 757,1754.78,2025-09,2025,9
+TXN00758,2025-11-19,Shopping,Clothing,Online Shop,5571.5,EXPENSE,Cash,Sample transaction 758,5571.5,2025-11,2025,11
+TXN00759,2025-11-08,Health,Clinic,Utility Provider,1337.21,EXPENSE,Debit Card,Sample transaction 759,1337.21,2025-11,2025,11
+TXN00760,2025-11-11,Shopping,Personal Care,Online Shop,1603.28,EXPENSE,Debit Card,Sample transaction 760,1603.28,2025-11,2025,11
+TXN00761,2025-01-01,Food,Food Delivery,City Cafe,1582.38,EXPENSE,Net Banking,Sample transaction 761,1582.38,2025-01,2025,1
+TXN00762,2025-08-01,Travel,Metro,City Cafe,906.64,EXPENSE,UPI,Sample transaction 762,906.64,2025-08,2025,8
+TXN00763,2025-11-24,Food,Cafe,Online Shop,673.32,EXPENSE,Net Banking,Sample transaction 763,673.32,2025-11,2025,11
+TXN00764,2025-10-09,Travel,Fuel,Book Hub,328.9,EXPENSE,Net Banking,Sample transaction 764,328.9,2025-10,2025,10
+TXN00765,2025-11-12,Others,Gifts,HealthPlus,525.34,EXPENSE,Cash,Sample transaction 765,525.34,2025-11,2025,11
+TXN00766,2025-01-19,Bills,Water,Utility Provider,2234.6,EXPENSE,Cash,Sample transaction 766,2234.6,2025-01,2025,1
+TXN00767,2025-07-31,Education,Books,Utility Provider,2096.01,EXPENSE,Net Banking,Sample transaction 767,2096.01,2025-07,2025,7
+TXN00768,2025-10-02,Food,Cafe,Utility Provider,2008.86,EXPENSE,UPI,Sample transaction 768,2008.86,2025-10,2025,10
+TXN00769,2025-03-18,Travel,Fuel,Fuel Point,880.92,EXPENSE,Debit Card,Sample transaction 769,880.92,2025-03,2025,3
+TXN00770,2025-10-20,Bills,Internet,Utility Provider,3931.29,EXPENSE,UPI,Sample transaction 770,3931.29,2025-10,2025,10
+TXN00771,2025-05-20,Travel,Bus,Online Shop,2198.77,EXPENSE,Debit Card,Sample transaction 771,2198.77,2025-05,2025,5
+TXN00772,2025-09-26,Travel,Fuel,City Cafe,966.83,EXPENSE,UPI,Sample transaction 772,966.83,2025-09,2025,9
+TXN00773,2025-08-16,Shopping,Personal Care,HealthPlus,1401.81,EXPENSE,Net Banking,Sample transaction 773,1401.81,2025-08,2025,8
+TXN00774,2025-06-08,Entertainment,Games,Fuel Point,1935.23,EXPENSE,Debit Card,Sample transaction 774,1935.23,2025-06,2025,6
+TXN00775,2025-04-16,Bills,Water,Online Shop,3932.2,EXPENSE,UPI,Sample transaction 775,3932.2,2025-04,2025,4
+TXN00776,2025-12-18,Health,Pharmacy,QuickMart,866.56,EXPENSE,Net Banking,Sample transaction 776,866.56,2025-12,2025,12
+TXN00777,2025-12-04,Entertainment,Movies,City Cafe,1465.02,EXPENSE,Credit Card,Sample transaction 777,1465.02,2025-12,2025,12
+TXN00778,2025-04-13,Food,Cafe,QuickMart,1354.08,EXPENSE,Credit Card,Sample transaction 778,1354.08,2025-04,2025,4
+TXN00779,2025-03-18,Food,Groceries,Fuel Point,87.38,EXPENSE,UPI,Sample transaction 779,87.38,2025-03,2025,3
+TXN00780,2025-04-16,Shopping,Household,Movie House,7557.57,EXPENSE,Debit Card,Sample transaction 780,7557.57,2025-04,2025,4
+TXN00781,2025-03-29,Food,Cafe,Local Store,1374.41,EXPENSE,Cash,Sample transaction 781,1374.41,2025-03,2025,3
+TXN00782,2025-12-12,Food,Food Delivery,Metro Services,181.81,EXPENSE,Net Banking,Sample transaction 782,181.81,2025-12,2025,12
+TXN00783,2025-10-31,Bills,Water,Fuel Point,1612.25,EXPENSE,UPI,Sample transaction 783,1612.25,2025-10,2025,10
+TXN00784,2025-08-27,Shopping,Clothing,HealthPlus,7373.57,EXPENSE,Credit Card,Sample transaction 784,7373.57,2025-08,2025,8
+TXN00785,2025-12-17,Bills,Water,Movie House,4279.28,EXPENSE,Credit Card,Sample transaction 785,4279.28,2025-12,2025,12
+TXN00786,2025-07-06,Travel,Metro,HealthPlus,1982.51,EXPENSE,Cash,Sample transaction 786,1982.51,2025-07,2025,7
+TXN00787,2025-01-16,Food,Groceries,Metro Services,911.03,EXPENSE,Credit Card,Sample transaction 787,911.03,2025-01,2025,1
+TXN00788,2025-06-28,Bills,Internet,QuickMart,2003.88,EXPENSE,Credit Card,Sample transaction 788,2003.88,2025-06,2025,6
+TXN00789,2025-10-12,Bills,Mobile,Movie House,1983.43,EXPENSE,Debit Card,Sample transaction 789,1983.43,2025-10,2025,10
+TXN00790,2025-10-08,Food,Food Delivery,Movie House,990.35,EXPENSE,Cash,Sample transaction 790,990.35,2025-10,2025,10
+TXN00791,2025-08-11,Shopping,Household,QuickMart,2042.0,EXPENSE,Net Banking,Sample transaction 791,2042.0,2025-08,2025,8
+TXN00792,2025-09-07,Food,Food Delivery,HealthPlus,847.18,EXPENSE,Debit Card,Sample transaction 792,847.18,2025-09,2025,9
+TXN00793,2025-06-07,Others,Gifts,Movie House,1515.73,EXPENSE,Cash,Sample transaction 793,1515.73,2025-06,2025,6
+TXN00794,2025-06-17,Shopping,Clothing,Local Store,6572.86,EXPENSE,Debit Card,Sample transaction 794,6572.86,2025-06,2025,6
+TXN00795,2025-12-05,Food,Cafe,City Cafe,1005.46,EXPENSE,Debit Card,Sample transaction 795,1005.46,2025-12,2025,12
+TXN00796,2025-12-15,Health,Clinic,Online Shop,1447.18,EXPENSE,Cash,Sample transaction 796,1447.18,2025-12,2025,12
+TXN00797,2025-06-26,Others,Repairs,Book Hub,69.89,EXPENSE,Debit Card,Sample transaction 797,69.89,2025-06,2025,6
+TXN00798,2025-05-31,Food,Groceries,Utility Provider,52.07,EXPENSE,UPI,Sample transaction 798,52.07,2025-05,2025,5
+TXN00799,2025-05-25,Health,Pharmacy,Utility Provider,1107.7,EXPENSE,Cash,Sample transaction 799,1107.7,2025-05,2025,5
+TXN00800,2025-07-27,Travel,Train,Metro Services,567.48,EXPENSE,Debit Card,Sample transaction 800,567.48,2025-07,2025,7
+TXN00801,2025-10-12,Travel,Metro,Metro Services,2107.91,EXPENSE,Debit Card,Sample transaction 801,2107.91,2025-10,2025,10
+TXN00802,2025-01-06,Food,Groceries,Book Hub,402.79,EXPENSE,Debit Card,Sample transaction 802,402.79,2025-01,2025,1
+TXN00803,2025-02-13,Food,Food Delivery,Movie House,2157.37,EXPENSE,Cash,Sample transaction 803,2157.37,2025-02,2025,2
+TXN00804,2025-11-16,Food,Food Delivery,Utility Provider,1402.52,EXPENSE,Debit Card,Sample transaction 804,1402.52,2025-11,2025,11
+TXN00805,2025-04-06,Travel,Fuel,City Cafe,1465.95,EXPENSE,Net Banking,Sample transaction 805,1465.95,2025-04,2025,4
+TXN00806,2025-05-18,Travel,Train,HealthPlus,325.63,REFUND,Credit Card,Sample transaction 806,-325.63,2025-05,2025,5
+TXN00807,2025-02-27,Shopping,Clothing,Online Shop,5904.09,EXPENSE,Cash,Sample transaction 807,5904.09,2025-02,2025,2
+TXN00808,2025-09-22,Food,Groceries,QuickMart,650.82,EXPENSE,Net Banking,Sample transaction 808,650.82,2025-09,2025,9
+TXN00809,2025-10-24,Travel,Fuel,Local Store,2263.78,EXPENSE,Cash,Sample transaction 809,2263.78,2025-10,2025,10
+TXN00810,2025-08-21,Shopping,Personal Care,Online Shop,2785.81,EXPENSE,Credit Card,Sample transaction 810,2785.81,2025-08,2025,8
+TXN00811,2025-03-27,Food,Cafe,Local Store,1831.08,EXPENSE,Cash,Sample transaction 811,1831.08,2025-03,2025,3
+TXN00812,2025-10-24,Food,Groceries,Movie House,1657.98,EXPENSE,UPI,Sample transaction 812,1657.98,2025-10,2025,10
+TXN00813,2025-05-27,Shopping,Electronics,Metro Services,6841.27,EXPENSE,Net Banking,Sample transaction 813,6841.27,2025-05,2025,5
+TXN00814,2025-05-24,Travel,Metro,Metro Services,84.8,EXPENSE,Net Banking,Sample transaction 814,84.8,2025-05,2025,5
+TXN00815,2025-03-19,Bills,Mobile,HealthPlus,1397.26,EXPENSE,Debit Card,Sample transaction 815,1397.26,2025-03,2025,3
+TXN00816,2025-09-28,Health,Clinic,Movie House,2460.98,EXPENSE,Debit Card,Sample transaction 816,2460.98,2025-09,2025,9
+TXN00817,2025-09-11,Entertainment,Subscriptions,HealthPlus,1937.4,EXPENSE,Debit Card,Sample transaction 817,1937.4,2025-09,2025,9
+TXN00818,2025-04-18,Shopping,Household,Local Store,2262.28,EXPENSE,Debit Card,Sample transaction 818,2262.28,2025-04,2025,4
+TXN00819,2025-08-26,Travel,Metro,Fuel Point,1216.85,EXPENSE,Debit Card,Sample transaction 819,1216.85,2025-08,2025,8
+TXN00820,2025-07-14,Bills,Water,Local Store,909.63,EXPENSE,Credit Card,Sample transaction 820,909.63,2025-07,2025,7
+TXN00821,2025-08-18,Travel,Metro,Local Store,2406.32,EXPENSE,UPI,Sample transaction 821,2406.32,2025-08,2025,8
+TXN00822,2025-09-30,Bills,Water,Online Shop,3038.68,EXPENSE,Credit Card,Sample transaction 822,3038.68,2025-09,2025,9
+TXN00823,2025-02-20,Food,Food Delivery,City Cafe,1179.72,EXPENSE,Net Banking,Sample transaction 823,1179.72,2025-02,2025,2
+TXN00824,2025-04-10,Shopping,Electronics,Book Hub,68.02,REFUND,UPI,Sample transaction 824,-68.02,2025-04,2025,4
+TXN00825,2025-09-26,Food,Food Delivery,Online Shop,911.22,EXPENSE,Debit Card,Sample transaction 825,911.22,2025-09,2025,9
+TXN00826,2025-01-18,Food,Groceries,City Cafe,189.36,EXPENSE,Net Banking,Sample transaction 826,189.36,2025-01,2025,1
+TXN00827,2025-11-23,Food,Groceries,Book Hub,261.65,EXPENSE,Net Banking,Sample transaction 827,261.65,2025-11,2025,11
+TXN00828,2025-04-05,Education,Stationery,QuickMart,501.44,EXPENSE,Cash,Sample transaction 828,501.44,2025-04,2025,4
+TXN00829,2025-05-22,Entertainment,Events,Online Shop,680.47,EXPENSE,UPI,Sample transaction 829,680.47,2025-05,2025,5
+TXN00830,2025-07-15,Travel,Fuel,Metro Services,682.68,EXPENSE,Cash,Sample transaction 830,682.68,2025-07,2025,7
+TXN00831,2025-02-05,Shopping,Electronics,Metro Services,1591.85,EXPENSE,Net Banking,Sample transaction 831,1591.85,2025-02,2025,2
+TXN00832,2025-08-09,Food,Groceries,QuickMart,2285.89,EXPENSE,UPI,Sample transaction 832,2285.89,2025-08,2025,8
+TXN00833,2025-02-07,Food,Cafe,Local Store,974.42,REFUND,UPI,Sample transaction 833,-974.42,2025-02,2025,2
+TXN00834,2025-12-07,Travel,Cab,Movie House,1765.14,EXPENSE,UPI,Sample transaction 834,1765.14,2025-12,2025,12
+TXN00835,2025-09-21,Bills,Water,QuickMart,1996.43,EXPENSE,Net Banking,Sample transaction 835,1996.43,2025-09,2025,9
+TXN00836,2025-04-26,Food,Food Delivery,Utility Provider,346.95,EXPENSE,Credit Card,Sample transaction 836,346.95,2025-04,2025,4
+TXN00837,2025-12-16,Travel,Fuel,QuickMart,1599.07,EXPENSE,Credit Card,Sample transaction 837,1599.07,2025-12,2025,12
+TXN00838,2025-10-01,Health,Clinic,Online Shop,247.12,EXPENSE,Debit Card,Sample transaction 838,247.12,2025-10,2025,10
+TXN00839,2025-04-01,Shopping,Personal Care,QuickMart,2531.19,EXPENSE,Credit Card,Sample transaction 839,2531.19,2025-04,2025,4
+TXN00840,2025-09-07,Food,Food Delivery,City Cafe,1851.54,EXPENSE,UPI,Sample transaction 840,1851.54,2025-09,2025,9
+TXN00841,2025-10-31,Food,Food Delivery,Online Shop,204.33,EXPENSE,Cash,Sample transaction 841,204.33,2025-10,2025,10
+TXN00842,2025-10-01,Others,Miscellaneous,Utility Provider,975.88,REFUND,UPI,Sample transaction 842,-975.88,2025-10,2025,10
+TXN00843,2025-07-27,Food,Food Delivery,Fuel Point,2353.22,EXPENSE,Debit Card,Sample transaction 843,2353.22,2025-07,2025,7
+TXN00844,2025-10-24,Food,Groceries,Local Store,140.35,EXPENSE,Cash,Sample transaction 844,140.35,2025-10,2025,10
+TXN00845,2025-11-13,Food,Restaurant,Online Shop,85.19,EXPENSE,UPI,Sample transaction 845,85.19,2025-11,2025,11
+TXN00846,2025-08-22,Bills,Electricity,Movie House,746.59,EXPENSE,Debit Card,Sample transaction 846,746.59,2025-08,2025,8
+TXN00847,2025-02-02,Entertainment,Subscriptions,Book Hub,876.49,EXPENSE,Credit Card,Sample transaction 847,876.49,2025-02,2025,2
+TXN00848,2025-03-03,Others,Repairs,City Cafe,1387.42,EXPENSE,UPI,Sample transaction 848,1387.42,2025-03,2025,3
+TXN00849,2025-10-31,Food,Groceries,Book Hub,345.83,EXPENSE,Debit Card,Sample transaction 849,345.83,2025-10,2025,10
+TXN00850,2025-12-23,Travel,Cab,Local Store,1124.72,EXPENSE,Debit Card,Sample transaction 850,1124.72,2025-12,2025,12
+TXN00851,2025-02-21,Entertainment,Subscriptions,Local Store,962.35,REFUND,UPI,Sample transaction 851,-962.35,2025-02,2025,2
+TXN00852,2025-04-02,Education,Stationery,Book Hub,1646.8,EXPENSE,Cash,Sample transaction 852,1646.8,2025-04,2025,4
+TXN00853,2025-12-21,Food,Restaurant,Book Hub,1617.57,EXPENSE,Debit Card,Sample transaction 853,1617.57,2025-12,2025,12
+TXN00854,2025-03-31,Bills,Electricity,QuickMart,3312.23,EXPENSE,Credit Card,Sample transaction 854,3312.23,2025-03,2025,3
+TXN00855,2025-06-28,Travel,Train,Fuel Point,627.32,EXPENSE,UPI,Sample transaction 855,627.32,2025-06,2025,6
+TXN00856,2025-11-13,Travel,Train,City Cafe,1293.47,EXPENSE,Credit Card,Sample transaction 856,1293.47,2025-11,2025,11
+TXN00857,2025-01-28,Food,Restaurant,HealthPlus,1728.85,EXPENSE,Cash,Sample transaction 857,1728.85,2025-01,2025,1
+TXN00858,2025-04-01,Food,Groceries,City Cafe,182.37,EXPENSE,Cash,Sample transaction 858,182.37,2025-04,2025,4
+TXN00859,2025-05-09,Travel,Bus,Fuel Point,156.13,EXPENSE,Debit Card,Sample transaction 859,156.13,2025-05,2025,5
+TXN00860,2025-03-22,Entertainment,Subscriptions,City Cafe,1311.51,EXPENSE,Cash,Sample transaction 860,1311.51,2025-03,2025,3
+TXN00861,2025-10-31,Shopping,Personal Care,QuickMart,5479.45,EXPENSE,Credit Card,Sample transaction 861,5479.45,2025-10,2025,10
+TXN00862,2025-04-27,Food,Food Delivery,City Cafe,2181.22,EXPENSE,UPI,Sample transaction 862,2181.22,2025-04,2025,4
+TXN00863,2025-08-30,Shopping,Clothing,HealthPlus,1330.54,EXPENSE,Debit Card,Sample transaction 863,1330.54,2025-08,2025,8
+TXN00864,2025-07-18,Travel,Bus,Online Shop,1813.56,EXPENSE,Debit Card,Sample transaction 864,1813.56,2025-07,2025,7
+TXN00865,2025-06-21,Food,Groceries,HealthPlus,737.48,EXPENSE,Cash,Sample transaction 865,737.48,2025-06,2025,6
+TXN00866,2025-08-03,Food,Cafe,Metro Services,588.64,EXPENSE,Net Banking,Sample transaction 866,588.64,2025-08,2025,8
+TXN00867,2025-03-29,Shopping,Electronics,City Cafe,6884.4,EXPENSE,Net Banking,Sample transaction 867,6884.4,2025-03,2025,3
+TXN00868,2025-08-31,Health,Clinic,City Cafe,85.53,EXPENSE,Debit Card,Sample transaction 868,85.53,2025-08,2025,8
+TXN00869,2025-06-17,Travel,Cab,Metro Services,2234.97,EXPENSE,Net Banking,Sample transaction 869,2234.97,2025-06,2025,6
+TXN00870,2025-01-03,Travel,Fuel,Fuel Point,148.14,EXPENSE,UPI,Sample transaction 870,148.14,2025-01,2025,1
+TXN00871,2025-08-06,Shopping,Personal Care,HealthPlus,5633.9,EXPENSE,Debit Card,Sample transaction 871,5633.9,2025-08,2025,8
+TXN00872,2025-02-12,Shopping,Clothing,Utility Provider,3371.62,EXPENSE,Credit Card,Sample transaction 872,3371.62,2025-02,2025,2
+TXN00873,2025-05-03,Bills,Electricity,HealthPlus,3109.95,EXPENSE,Net Banking,Sample transaction 873,3109.95,2025-05,2025,5
+TXN00874,2025-10-26,Food,Food Delivery,Book Hub,1186.21,EXPENSE,Debit Card,Sample transaction 874,1186.21,2025-10,2025,10
+TXN00875,2025-07-09,Bills,Electricity,Utility Provider,596.93,EXPENSE,Net Banking,Sample transaction 875,596.93,2025-07,2025,7
+TXN00876,2025-01-17,Travel,Metro,Movie House,1760.23,EXPENSE,Debit Card,Sample transaction 876,1760.23,2025-01,2025,1
+TXN00877,2025-12-17,Food,Cafe,Utility Provider,1852.61,EXPENSE,UPI,Sample transaction 877,1852.61,2025-12,2025,12
+TXN00878,2025-02-26,Travel,Bus,Metro Services,1566.88,EXPENSE,Net Banking,Sample transaction 878,1566.88,2025-02,2025,2
+TXN00879,2025-12-27,Food,Restaurant,Fuel Point,389.09,EXPENSE,UPI,Sample transaction 879,389.09,2025-12,2025,12
+TXN00880,2025-11-29,Shopping,Electronics,Online Shop,6134.91,EXPENSE,Net Banking,Sample transaction 880,6134.91,2025-11,2025,11
+TXN00881,2025-12-15,Travel,Fuel,HealthPlus,205.25,EXPENSE,Net Banking,Sample transaction 881,205.25,2025-12,2025,12
+TXN00882,2025-09-27,Health,Clinic,Fuel Point,1789.07,EXPENSE,Credit Card,Sample transaction 882,1789.07,2025-09,2025,9
+TXN00883,2025-08-20,Bills,Electricity,Book Hub,4012.71,EXPENSE,Debit Card,Sample transaction 883,4012.71,2025-08,2025,8
+TXN00884,2025-05-28,Others,Gifts,Metro Services,317.94,EXPENSE,Cash,Sample transaction 884,317.94,2025-05,2025,5
+TXN00885,2025-03-19,Health,Fitness,Fuel Point,1072.01,REFUND,Debit Card,Sample transaction 885,-1072.01,2025-03,2025,3
+TXN00886,2025-08-31,Travel,Bus,Local Store,582.17,REFUND,Debit Card,Sample transaction 886,-582.17,2025-08,2025,8
+TXN00887,2025-09-24,Bills,Water,HealthPlus,3054.19,EXPENSE,Net Banking,Sample transaction 887,3054.19,2025-09,2025,9
+TXN00888,2025-12-07,Bills,Water,Online Shop,2682.46,EXPENSE,Debit Card,Sample transaction 888,2682.46,2025-12,2025,12
+TXN00889,2025-05-14,Food,Cafe,Local Store,2428.27,EXPENSE,Debit Card,Sample transaction 889,2428.27,2025-05,2025,5
+TXN00890,2025-06-30,Travel,Cab,Fuel Point,1565.64,EXPENSE,Credit Card,Sample transaction 890,1565.64,2025-06,2025,6
+TXN00891,2025-04-04,Others,Repairs,Metro Services,1747.51,EXPENSE,Debit Card,Sample transaction 891,1747.51,2025-04,2025,4
+TXN00892,2025-05-02,Food,Cafe,Utility Provider,1457.59,EXPENSE,Debit Card,Sample transaction 892,1457.59,2025-05,2025,5
+TXN00893,2025-04-16,Shopping,Clothing,HealthPlus,7828.58,EXPENSE,Net Banking,Sample transaction 893,7828.58,2025-04,2025,4
+TXN00894,2025-03-25,Shopping,Clothing,Metro Services,3355.59,EXPENSE,Cash,Sample transaction 894,3355.59,2025-03,2025,3
+TXN00895,2025-06-13,Food,Cafe,Online Shop,1635.75,EXPENSE,Net Banking,Sample transaction 895,1635.75,2025-06,2025,6
+TXN00896,2025-12-08,Food,Food Delivery,HealthPlus,879.78,EXPENSE,UPI,Sample transaction 896,879.78,2025-12,2025,12
+TXN00897,2025-03-13,Bills,Electricity,HealthPlus,1986.85,EXPENSE,Credit Card,Sample transaction 897,1986.85,2025-03,2025,3
+TXN00898,2025-02-17,Travel,Train,City Cafe,1621.22,EXPENSE,Credit Card,Sample transaction 898,1621.22,2025-02,2025,2
+TXN00899,2025-04-11,Food,Food Delivery,Fuel Point,1708.81,EXPENSE,Cash,Sample transaction 899,1708.81,2025-04,2025,4
+TXN00900,2025-04-10,Shopping,Clothing,Book Hub,3016.31,EXPENSE,Credit Card,Sample transaction 900,3016.31,2025-04,2025,4
+TXN00901,2025-07-17,Travel,Metro,HealthPlus,895.05,EXPENSE,Net Banking,Sample transaction 901,895.05,2025-07,2025,7
+TXN00902,2025-02-14,Food,Food Delivery,HealthPlus,1866.74,EXPENSE,Credit Card,Sample transaction 902,1866.74,2025-02,2025,2
+TXN00903,2025-03-25,Entertainment,Subscriptions,Movie House,1835.08,EXPENSE,Net Banking,Sample transaction 903,1835.08,2025-03,2025,3
+TXN00904,2025-02-14,Food,Cafe,Utility Provider,1212.8,EXPENSE,UPI,Sample transaction 904,1212.8,2025-02,2025,2
+TXN00905,2025-10-30,Entertainment,Movies,Online Shop,66.22,EXPENSE,Cash,Sample transaction 905,66.22,2025-10,2025,10
+TXN00906,2025-03-31,Shopping,Electronics,HealthPlus,6691.81,EXPENSE,UPI,Sample transaction 906,6691.81,2025-03,2025,3
+TXN00907,2025-06-04,Health,Clinic,City Cafe,1260.55,EXPENSE,UPI,Sample transaction 907,1260.55,2025-06,2025,6
+TXN00908,2025-01-02,Food,Cafe,HealthPlus,2392.27,EXPENSE,UPI,Sample transaction 908,2392.27,2025-01,2025,1
+TXN00909,2025-12-01,Bills,Mobile,City Cafe,2365.92,EXPENSE,UPI,Sample transaction 909,2365.92,2025-12,2025,12
+TXN00910,2025-03-03,Entertainment,Subscriptions,Utility Provider,2486.12,EXPENSE,Net Banking,Sample transaction 910,2486.12,2025-03,2025,3
+TXN00911,2025-09-04,Shopping,Household,QuickMart,3913.12,EXPENSE,Credit Card,Sample transaction 911,3913.12,2025-09,2025,9
+TXN00912,2025-09-20,Entertainment,Movies,Local Store,2120.94,EXPENSE,Debit Card,Sample transaction 912,2120.94,2025-09,2025,9
+TXN00913,2025-06-13,Shopping,Electronics,Utility Provider,612.53,EXPENSE,UPI,Sample transaction 913,612.53,2025-06,2025,6
+TXN00914,2025-05-29,Travel,Fuel,Metro Services,1308.97,EXPENSE,UPI,Sample transaction 914,1308.97,2025-05,2025,5
+TXN00915,2025-11-03,Entertainment,Events,Online Shop,2187.49,EXPENSE,Credit Card,Sample transaction 915,2187.49,2025-11,2025,11
+TXN00916,2025-12-17,Bills,Mobile,Local Store,2736.2,EXPENSE,Debit Card,Sample transaction 916,2736.2,2025-12,2025,12
+TXN00917,2025-09-23,Travel,Bus,Metro Services,1059.39,EXPENSE,UPI,Sample transaction 917,1059.39,2025-09,2025,9
+TXN00918,2025-04-22,Food,Restaurant,Fuel Point,2087.36,EXPENSE,Net Banking,Sample transaction 918,2087.36,2025-04,2025,4
+TXN00919,2025-12-20,Health,Fitness,QuickMart,2122.87,EXPENSE,Cash,Sample transaction 919,2122.87,2025-12,2025,12
+TXN00920,2025-08-24,Education,Books,HealthPlus,2056.17,EXPENSE,Credit Card,Sample transaction 920,2056.17,2025-08,2025,8
+TXN00921,2025-06-09,Bills,Internet,Utility Provider,4036.85,EXPENSE,Debit Card,Sample transaction 921,4036.85,2025-06,2025,6
+TXN00922,2025-12-30,Travel,Fuel,Metro Services,594.78,EXPENSE,Debit Card,Sample transaction 922,594.78,2025-12,2025,12
+TXN00923,2025-06-07,Food,Restaurant,QuickMart,2453.72,EXPENSE,UPI,Sample transaction 923,2453.72,2025-06,2025,6
+TXN00924,2025-01-10,Entertainment,Subscriptions,Fuel Point,154.17,EXPENSE,Net Banking,Sample transaction 924,154.17,2025-01,2025,1
+TXN00925,2025-01-31,Shopping,Household,QuickMart,658.38,REFUND,Net Banking,Sample transaction 925,-658.38,2025-01,2025,1
+TXN00926,2025-04-16,Shopping,Electronics,Online Shop,2941.96,EXPENSE,Net Banking,Sample transaction 926,2941.96,2025-04,2025,4
+TXN00927,2025-06-28,Travel,Train,Fuel Point,1962.97,EXPENSE,Net Banking,Sample transaction 927,1962.97,2025-06,2025,6
+TXN00928,2025-02-04,Food,Groceries,Online Shop,1345.65,EXPENSE,Debit Card,Sample transaction 928,1345.65,2025-02,2025,2
+TXN00929,2025-10-03,Food,Groceries,HealthPlus,2314.37,EXPENSE,Credit Card,Sample transaction 929,2314.37,2025-10,2025,10
+TXN00930,2025-12-24,Shopping,Personal Care,Book Hub,1037.13,EXPENSE,Cash,Sample transaction 930,1037.13,2025-12,2025,12
+TXN00931,2025-04-20,Shopping,Personal Care,QuickMart,7879.98,EXPENSE,Net Banking,Sample transaction 931,7879.98,2025-04,2025,4
+TXN00932,2025-03-11,Shopping,Household,Utility Provider,4545.63,EXPENSE,Cash,Sample transaction 932,4545.63,2025-03,2025,3
+TXN00933,2025-03-01,Travel,Bus,HealthPlus,1520.95,EXPENSE,Debit Card,Sample transaction 933,1520.95,2025-03,2025,3
+TXN00934,2025-10-11,Travel,Bus,HealthPlus,512.52,EXPENSE,Credit Card,Sample transaction 934,512.52,2025-10,2025,10
+TXN00935,2025-04-02,Food,Food Delivery,Fuel Point,1696.63,EXPENSE,UPI,Sample transaction 935,1696.63,2025-04,2025,4
+TXN00936,2025-03-03,Food,Food Delivery,Metro Services,1752.84,EXPENSE,UPI,Sample transaction 936,1752.84,2025-03,2025,3
+TXN00937,2025-07-06,Others,Miscellaneous,Book Hub,540.65,EXPENSE,UPI,Sample transaction 937,540.65,2025-07,2025,7
+TXN00938,2025-04-30,Health,Fitness,Movie House,1272.82,EXPENSE,Net Banking,Sample transaction 938,1272.82,2025-04,2025,4
+TXN00939,2025-05-20,Entertainment,Subscriptions,Book Hub,922.44,EXPENSE,Cash,Sample transaction 939,922.44,2025-05,2025,5
+TXN00940,2025-09-19,Travel,Bus,HealthPlus,314.69,EXPENSE,Debit Card,Sample transaction 940,314.69,2025-09,2025,9
+TXN00941,2025-11-18,Education,Books,QuickMart,294.03,EXPENSE,Cash,Sample transaction 941,294.03,2025-11,2025,11
+TXN00942,2025-12-14,Food,Restaurant,Metro Services,987.45,EXPENSE,Credit Card,Sample transaction 942,987.45,2025-12,2025,12
+TXN00943,2025-11-15,Bills,Electricity,HealthPlus,2483.79,EXPENSE,Debit Card,Sample transaction 943,2483.79,2025-11,2025,11
+TXN00944,2025-05-31,Bills,Water,Fuel Point,2578.24,EXPENSE,Net Banking,Sample transaction 944,2578.24,2025-05,2025,5
+TXN00945,2025-01-10,Others,Gifts,QuickMart,2477.24,EXPENSE,Cash,Sample transaction 945,2477.24,2025-01,2025,1
+TXN00946,2025-08-19,Travel,Bus,Metro Services,1134.26,EXPENSE,Net Banking,Sample transaction 946,1134.26,2025-08,2025,8
+TXN00947,2025-12-04,Health,Clinic,Book Hub,2217.52,EXPENSE,Debit Card,Sample transaction 947,2217.52,2025-12,2025,12
+TXN00948,2025-06-09,Bills,Water,Fuel Point,2689.19,EXPENSE,Net Banking,Sample transaction 948,2689.19,2025-06,2025,6
+TXN00949,2025-10-20,Shopping,Electronics,Book Hub,3252.8,EXPENSE,Net Banking,Sample transaction 949,3252.8,2025-10,2025,10
+TXN00950,2025-12-13,Travel,Metro,Utility Provider,189.65,REFUND,Credit Card,Sample transaction 950,-189.65,2025-12,2025,12
+TXN00951,2025-10-26,Food,Cafe,Utility Provider,982.4,EXPENSE,Cash,Sample transaction 951,982.4,2025-10,2025,10
+TXN00952,2025-06-29,Food,Restaurant,Movie House,656.65,EXPENSE,UPI,Sample transaction 952,656.65,2025-06,2025,6
+TXN00953,2025-12-19,Food,Cafe,Fuel Point,330.45,EXPENSE,Credit Card,Sample transaction 953,330.45,2025-12,2025,12
+TXN00954,2025-01-20,Shopping,Personal Care,HealthPlus,7231.0,EXPENSE,Net Banking,Sample transaction 954,7231.0,2025-01,2025,1
+TXN00955,2025-01-12,Others,Miscellaneous,QuickMart,1447.37,EXPENSE,Cash,Sample transaction 955,1447.37,2025-01,2025,1
+TXN00956,2025-02-21,Bills,Internet,Utility Provider,2411.63,EXPENSE,Debit Card,Sample transaction 956,2411.63,2025-02,2025,2
+TXN00957,2025-11-11,Travel,Bus,QuickMart,544.31,EXPENSE,Net Banking,Sample transaction 957,544.31,2025-11,2025,11
+TXN00958,2025-04-20,Travel,Fuel,City Cafe,778.43,EXPENSE,Net Banking,Sample transaction 958,778.43,2025-04,2025,4
+TXN00959,2025-02-17,Bills,Electricity,Fuel Point,1448.13,EXPENSE,Cash,Sample transaction 959,1448.13,2025-02,2025,2
+TXN00960,2025-08-07,Food,Groceries,Online Shop,1646.27,EXPENSE,Cash,Sample transaction 960,1646.27,2025-08,2025,8
+TXN00961,2025-12-06,Shopping,Electronics,Fuel Point,2159.87,EXPENSE,Debit Card,Sample transaction 961,2159.87,2025-12,2025,12
+TXN00962,2025-01-10,Bills,Internet,HealthPlus,1194.4,EXPENSE,Credit Card,Sample transaction 962,1194.4,2025-01,2025,1
+TXN00963,2025-11-23,Shopping,Personal Care,City Cafe,5867.6,EXPENSE,Credit Card,Sample transaction 963,5867.6,2025-11,2025,11
+TXN00964,2025-08-25,Food,Restaurant,Book Hub,1878.76,EXPENSE,Cash,Sample transaction 964,1878.76,2025-08,2025,8
+TXN00965,2025-06-13,Health,Pharmacy,Online Shop,1603.12,EXPENSE,Credit Card,Sample transaction 965,1603.12,2025-06,2025,6
+TXN00966,2025-11-27,Food,Restaurant,City Cafe,1044.37,EXPENSE,UPI,Sample transaction 966,1044.37,2025-11,2025,11
+TXN00967,2025-05-06,Entertainment,Events,Book Hub,1187.19,EXPENSE,Cash,Sample transaction 967,1187.19,2025-05,2025,5
+TXN00968,2025-11-28,Education,Books,Online Shop,440.43,EXPENSE,Credit Card,Sample transaction 968,440.43,2025-11,2025,11
+TXN00969,2025-12-04,Shopping,Clothing,QuickMart,2855.54,REFUND,Credit Card,Sample transaction 969,-2855.54,2025-12,2025,12
+TXN00970,2025-11-05,Travel,Fuel,Utility Provider,2256.41,EXPENSE,UPI,Sample transaction 970,2256.41,2025-11,2025,11
+TXN00971,2025-07-23,Education,Stationery,Movie House,2114.74,EXPENSE,Net Banking,Sample transaction 971,2114.74,2025-07,2025,7
+TXN00972,2025-03-03,Shopping,Household,Utility Provider,903.94,EXPENSE,Credit Card,Sample transaction 972,903.94,2025-03,2025,3
+TXN00973,2025-10-27,Entertainment,Games,QuickMart,2341.98,EXPENSE,Debit Card,Sample transaction 973,2341.98,2025-10,2025,10
+TXN00974,2025-04-20,Others,Miscellaneous,Local Store,1050.52,EXPENSE,Cash,Sample transaction 974,1050.52,2025-04,2025,4
+TXN00975,2025-10-01,Travel,Fuel,City Cafe,825.4,EXPENSE,Credit Card,Sample transaction 975,825.4,2025-10,2025,10
+TXN00976,2025-03-16,Travel,Metro,Movie House,1608.8,REFUND,UPI,Sample transaction 976,-1608.8,2025-03,2025,3
+TXN00977,2025-12-06,Entertainment,Movies,City Cafe,1742.17,EXPENSE,Credit Card,Sample transaction 977,1742.17,2025-12,2025,12
+TXN00978,2025-10-10,Travel,Metro,Fuel Point,2262.73,EXPENSE,Debit Card,Sample transaction 978,2262.73,2025-10,2025,10
+TXN00979,2025-08-15,Travel,Bus,Online Shop,2322.39,EXPENSE,UPI,Sample transaction 979,2322.39,2025-08,2025,8
+TXN00980,2025-05-01,Travel,Cab,Book Hub,2293.93,EXPENSE,UPI,Sample transaction 980,2293.93,2025-05,2025,5
+TXN00981,2025-05-21,Health,Clinic,Utility Provider,1204.17,EXPENSE,Cash,Sample transaction 981,1204.17,2025-05,2025,5
+TXN00982,2025-02-21,Health,Fitness,Book Hub,689.38,EXPENSE,Net Banking,Sample transaction 982,689.38,2025-02,2025,2
+TXN00983,2025-10-08,Entertainment,Subscriptions,Metro Services,1753.26,EXPENSE,Cash,Sample transaction 983,1753.26,2025-10,2025,10
+TXN00984,2025-11-25,Food,Food Delivery,Movie House,540.18,EXPENSE,UPI,Sample transaction 984,540.18,2025-11,2025,11
+TXN00985,2025-02-26,Food,Restaurant,Utility Provider,2125.05,EXPENSE,Cash,Sample transaction 985,2125.05,2025-02,2025,2
+TXN00986,2025-09-02,Health,Pharmacy,Utility Provider,688.67,EXPENSE,Credit Card,Sample transaction 986,688.67,2025-09,2025,9
+TXN00987,2025-04-12,Food,Cafe,Movie House,495.63,EXPENSE,Debit Card,Sample transaction 987,495.63,2025-04,2025,4
+TXN00988,2025-01-11,Education,Stationery,QuickMart,1635.41,EXPENSE,Cash,Sample transaction 988,1635.41,2025-01,2025,1
+TXN00989,2025-04-12,Food,Restaurant,Movie House,171.97,EXPENSE,Credit Card,Sample transaction 989,171.97,2025-04,2025,4
+TXN00990,2025-03-18,Food,Cafe,Local Store,466.8,EXPENSE,Net Banking,Sample transaction 990,466.8,2025-03,2025,3
+TXN00991,2025-08-11,Entertainment,Subscriptions,City Cafe,2076.78,EXPENSE,Debit Card,Sample transaction 991,2076.78,2025-08,2025,8
+TXN00992,2025-04-08,Education,Course,Metro Services,755.51,EXPENSE,Cash,Sample transaction 992,755.51,2025-04,2025,4
+TXN00993,2025-04-16,Bills,Mobile,Metro Services,1095.33,EXPENSE,UPI,Sample transaction 993,1095.33,2025-04,2025,4
+TXN00994,2025-05-29,Others,Gifts,Utility Provider,1563.32,EXPENSE,Net Banking,Sample transaction 994,1563.32,2025-05,2025,5
+TXN00995,2025-12-17,Bills,Electricity,Book Hub,859.46,EXPENSE,Debit Card,Sample transaction 995,859.46,2025-12,2025,12
+TXN00996,2025-07-16,Bills,Mobile,City Cafe,2639.4,EXPENSE,Cash,Sample transaction 996,2639.4,2025-07,2025,7
+TXN00997,2025-07-01,Others,Repairs,Local Store,2419.66,EXPENSE,UPI,Sample transaction 997,2419.66,2025-07,2025,7
+TXN00998,2025-05-10,Shopping,Personal Care,Fuel Point,3278.64,EXPENSE,UPI,Sample transaction 998,3278.64,2025-05,2025,5
+TXN00999,2025-10-25,Food,Restaurant,HealthPlus,1284.18,EXPENSE,Debit Card,Sample transaction 999,1284.18,2025-10,2025,10
+TXN01000,2025-02-15,Travel,Train,Utility Provider,1110.68,EXPENSE,UPI,Sample transaction 1000,1110.68,2025-02,2025,2
